@@ -5,11 +5,11 @@
 //! - per-word encoding prefixes "▁" (metaspace, per word)
 //! - normalization is NFC composition plus the precompiled charsmap
 //!   ONLY — compatibility forms ("ﬁ", "…", fullwidth) pass through
-//!   and hit [UNK]
+//!   and hit `[UNK]`
 //! - segmentation is Unigram Viterbi over piece scores (NOT pair BPE)
 //! - a chunk present in the vocab is returned whole
 //! - unknown characters take the minimum vocab score; consecutive
-//!   unknowns fuse into a single [UNK]
+//!   unknowns fuse into a single `[UNK]`
 
 use std::collections::HashMap;
 
@@ -118,7 +118,7 @@ impl SpmBpe {
         ids
     }
 
-    /// Word-piece alignment for [`encode_words`]: `alignment[i]` is the
+    /// Word-piece alignment for [`Self::encode_words`]: `alignment[i]` is the
     /// word index owning output position i (None at the framing ids).
     pub fn alignment(&self, words: &[&str]) -> Vec<Option<u32>> {
         let mut align = vec![None];

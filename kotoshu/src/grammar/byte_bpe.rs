@@ -245,7 +245,7 @@ impl ByteBpe {
         ids
     }
 
-    /// Word-piece alignment for [`encode_words`].
+    /// Word-piece alignment for [`Self::encode_words`].
     pub fn alignment(&self, words: &[&str]) -> Vec<Option<u32>> {
         let mut align = vec![None];
         for (i, &w) in words.iter().enumerate() {

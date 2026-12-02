@@ -83,14 +83,17 @@ base_dic = os.path.join(FIXTURES_DIR, "spec/integrational/fixtures/base")
 base = kotoshu_native.Dictionary.load(f"{base_dic}.aff", f"{base_dic}.dic")
 check_equal("base correct('hello')", True, base.correct("hello"))
 check_equal("base correct('hlelo') — conformance vector", False, base.correct("hlelo"))
+# Confidences follow the enhanced score (continuous log-scale rank when
+# the embedded map covers the word, frequency bonus otherwise) - the
+# same values the C-ABI conformance asserts.
 check_equal(
     "base suggest('hlelo', 5) — conformance vector",
     [
-        {"word": "hello", "distance": 1, "confidence": 0.5, "source": "symspell"},
-        {"word": "help", "distance": 2, "confidence": 1 / 3, "source": "symspell"},
-        {"word": "hero", "distance": 2, "confidence": 1 / 3, "source": "symspell"},
-        {"word": "hell", "distance": 2, "confidence": 1 / 3, "source": "symspell"},
-        {"word": "heel", "distance": 2, "confidence": 1 / 3, "source": "symspell"},
+        {"word": "hello", "distance": 1, "confidence": 0.475, "source": "symspell"},
+        {"word": "help", "distance": 2, "confidence": 0.31666666666666665, "source": "symspell"},
+        {"word": "hero", "distance": 2, "confidence": 0.31666666666666665, "source": "symspell"},
+        {"word": "hell", "distance": 2, "confidence": 0.31666666666666665, "source": "symspell"},
+        {"word": "heel", "distance": 2, "confidence": 0.31666666666666665, "source": "symspell"},
     ],
     base.suggest("hlelo", 5),
 )
