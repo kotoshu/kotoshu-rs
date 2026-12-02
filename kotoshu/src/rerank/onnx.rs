@@ -104,7 +104,7 @@ pub struct OrtProvider {
 /// finds no onnxruntime; the panic is caught here so callers get an
 /// `Err` and tests can skip cleanly. An explicit path (either env var)
 /// fails with a proper error instead.
-fn init_dylib() -> Result<(), OrtError> {
+pub(crate) fn init_dylib() -> Result<(), OrtError> {
     static INIT: OnceLock<Result<(), String>> = OnceLock::new();
     INIT.get_or_init(|| {
         let explicit = std::env::var_os(DYLIB_ENV)

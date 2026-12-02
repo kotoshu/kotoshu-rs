@@ -23,6 +23,9 @@ default = []
 # third-party dependencies. wasm-pack builds pass --features wasm
 # (scripts/wasm_build.sh — parsanol's build shape).
 wasm = ["kotoshu/wasm"]
+# The zh segmenter rides the core's grammar feature (TODO.grammar):
+# loadedZhSegmenter joins the JS surface when this is on.
+grammar = ["kotoshu/grammar"]
 
 [dependencies]
 kotoshu = { path = "../kotoshu" }

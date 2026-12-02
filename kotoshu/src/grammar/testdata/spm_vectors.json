@@ -1,0 +1,11875 @@
+{
+  "cls_id": 1,
+  "sep_id": 2,
+  "cases": [
+    {
+      "words": [
+        "Being"
+      ],
+      "input_ids": [
+        1,
+        3555,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "in"
+      ],
+      "input_ids": [
+        1,
+        267,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Asian"
+      ],
+      "input_ids": [
+        1,
+        3895,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "society"
+      ],
+      "input_ids": [
+        1,
+        1846,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "where"
+      ],
+      "input_ids": [
+        1,
+        399,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "genetic"
+      ],
+      "input_ids": [
+        1,
+        5544,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Some"
+      ],
+      "input_ids": [
+        1,
+        879,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "will"
+      ],
+      "input_ids": [
+        1,
+        296,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "wish"
+      ],
+      "input_ids": [
+        1,
+        1437,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "to"
+      ],
+      "input_ids": [
+        1,
+        264,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "keep"
+      ],
+      "input_ids": [
+        1,
+        548,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "it"
+      ],
+      "input_ids": [
+        1,
+        278,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "And"
+      ],
+      "input_ids": [
+        1,
+        414,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "even"
+      ],
+      "input_ids": [
+        1,
+        402,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "we"
+      ],
+      "input_ids": [
+        1,
+        301,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "gather"
+      ],
+      "input_ids": [
+        1,
+        5197,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "together"
+      ],
+      "input_ids": [
+        1,
+        603,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "more"
+      ],
+      "input_ids": [
+        1,
+        310,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "The"
+      ],
+      "input_ids": [
+        1,
+        279,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "next"
+      ],
+      "input_ids": [
+        1,
+        498,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "two"
+      ],
+      "input_ids": [
+        1,
+        375,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "paragraphs"
+      ],
+      "input_ids": [
+        1,
+        16503,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "will"
+      ],
+      "input_ids": [
+        1,
+        296,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "be"
+      ],
+      "input_ids": [
+        1,
+        282,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Also"
+      ],
+      "input_ids": [
+        1,
+        1184,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "they"
+      ],
+      "input_ids": [
+        1,
+        306,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "can"
+      ],
+      "input_ids": [
+        1,
+        295,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "prevent"
+      ],
+      "input_ids": [
+        1,
+        1843,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "disease"
+      ],
+      "input_ids": [
+        1,
+        1682,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "And"
+      ],
+      "input_ids": [
+        1,
+        414,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "I"
+      ],
+      "input_ids": [
+        1,
+        273,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "am"
+      ],
+      "input_ids": [
+        1,
+        481,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "able"
+      ],
+      "input_ids": [
+        1,
+        526,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "to"
+      ],
+      "input_ids": [
+        1,
+        264,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "easily"
+      ],
+      "input_ids": [
+        1,
+        1166,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Not"
+      ],
+      "input_ids": [
+        1,
+        951,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "only"
+      ],
+      "input_ids": [
+        1,
+        364,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "child"
+      ],
+      "input_ids": [
+        1,
+        853,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "but"
+      ],
+      "input_ids": [
+        1,
+        304,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "also"
+      ],
+      "input_ids": [
+        1,
+        327,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Thus"
+      ],
+      "input_ids": [
+        1,
+        3348,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        ","
+      ],
+      "input_ids": [
+        1,
+        366,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "advice"
+      ],
+      "input_ids": [
+        1,
+        1678,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "from"
+      ],
+      "input_ids": [
+        1,
+        292,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "hospital"
+      ],
+      "input_ids": [
+        1,
+        2096,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "plays"
+      ],
+      "input_ids": [
+        1,
+        2787,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Facebook"
+      ],
+      "input_ids": [
+        1,
+        1401,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "and"
+      ],
+      "input_ids": [
+        1,
+        263,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Twitter"
+      ],
+      "input_ids": [
+        1,
+        2125,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "can"
+      ],
+      "input_ids": [
+        1,
+        295,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "serve"
+      ],
+      "input_ids": [
+        1,
+        1643,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "as"
+      ],
+      "input_ids": [
+        1,
+        283,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "If"
+      ],
+      "input_ids": [
+        1,
+        369,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "they"
+      ],
+      "input_ids": [
+        1,
+        306,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "do"
+      ],
+      "input_ids": [
+        1,
+        333,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "n't"
+      ],
+      "input_ids": [
+        1,
+        2030,
+        280,
+        297,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "treat"
+      ],
+      "input_ids": [
+        1,
+        2435,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "their"
+      ],
+      "input_ids": [
+        1,
+        308,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "With"
+      ],
+      "input_ids": [
+        1,
+        559,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "help"
+      ],
+      "input_ids": [
+        1,
+        408,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "of"
+      ],
+      "input_ids": [
+        1,
+        265,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "social"
+      ],
+      "input_ids": [
+        1,
+        728,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "media"
+      ],
+      "input_ids": [
+        1,
+        806,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Whereas"
+      ],
+      "input_ids": [
+        1,
+        15137,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        ","
+      ],
+      "input_ids": [
+        1,
+        366,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "it"
+      ],
+      "input_ids": [
+        1,
+        278,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "can"
+      ],
+      "input_ids": [
+        1,
+        295,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "also"
+      ],
+      "input_ids": [
+        1,
+        327,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "make"
+      ],
+      "input_ids": [
+        1,
+        365,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "This"
+      ],
+      "input_ids": [
+        1,
+        329,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "will"
+      ],
+      "input_ids": [
+        1,
+        296,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "result"
+      ],
+      "input_ids": [
+        1,
+        868,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "in"
+      ],
+      "input_ids": [
+        1,
+        267,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "unnecessary"
+      ],
+      "input_ids": [
+        1,
+        7291,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "conflicts"
+      ],
+      "input_ids": [
+        1,
+        8603,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "He"
+      ],
+      "input_ids": [
+        1,
+        383,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "or"
+      ],
+      "input_ids": [
+        1,
+        289,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "she"
+      ],
+      "input_ids": [
+        1,
+        373,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "might"
+      ],
+      "input_ids": [
+        1,
+        520,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "even"
+      ],
+      "input_ids": [
+        1,
+        402,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "be"
+      ],
+      "input_ids": [
+        1,
+        282,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "This"
+      ],
+      "input_ids": [
+        1,
+        329,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "is"
+      ],
+      "input_ids": [
+        1,
+        269,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "potential"
+      ],
+      "input_ids": [
+        1,
+        1068,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "consequence"
+      ],
+      "input_ids": [
+        1,
+        8502,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "if"
+      ],
+      "input_ids": [
+        1,
+        337,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "If"
+      ],
+      "input_ids": [
+        1,
+        369,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "he"
+      ],
+      "input_ids": [
+        1,
+        313,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "chooses"
+      ],
+      "input_ids": [
+        1,
+        16263,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "to"
+      ],
+      "input_ids": [
+        1,
+        264,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "live"
+      ],
+      "input_ids": [
+        1,
+        685,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "in"
+      ],
+      "input_ids": [
+        1,
+        267,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "They"
+      ],
+      "input_ids": [
+        1,
+        450,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "need"
+      ],
+      "input_ids": [
+        1,
+        389,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "to"
+      ],
+      "input_ids": [
+        1,
+        264,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "ask"
+      ],
+      "input_ids": [
+        1,
+        1024,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "for"
+      ],
+      "input_ids": [
+        1,
+        270,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "doctor"
+      ],
+      "input_ids": [
+        1,
+        2278,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "To"
+      ],
+      "input_ids": [
+        1,
+        502,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "prevent"
+      ],
+      "input_ids": [
+        1,
+        1843,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "that"
+      ],
+      "input_ids": [
+        1,
+        272,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "from"
+      ],
+      "input_ids": [
+        1,
+        292,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "happening"
+      ],
+      "input_ids": [
+        1,
+        2912,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        ","
+      ],
+      "input_ids": [
+        1,
+        366,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "There"
+      ],
+      "input_ids": [
+        1,
+        443,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "also"
+      ],
+      "input_ids": [
+        1,
+        327,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "exists"
+      ],
+      "input_ids": [
+        1,
+        4372,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "some"
+      ],
+      "input_ids": [
+        1,
+        347,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "probability"
+      ],
+      "input_ids": [
+        1,
+        8385,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "of"
+      ],
+      "input_ids": [
+        1,
+        265,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "This"
+      ],
+      "input_ids": [
+        1,
+        329,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "means"
+      ],
+      "input_ids": [
+        1,
+        666,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "that"
+      ],
+      "input_ids": [
+        1,
+        272,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "students"
+      ],
+      "input_ids": [
+        1,
+        598,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "are"
+      ],
+      "input_ids": [
+        1,
+        281,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "People"
+      ],
+      "input_ids": [
+        1,
+        1792,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "do"
+      ],
+      "input_ids": [
+        1,
+        333,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "not"
+      ],
+      "input_ids": [
+        1,
+        298,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "have"
+      ],
+      "input_ids": [
+        1,
+        286,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "ability"
+      ],
+      "input_ids": [
+        1,
+        1211,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Parents"
+      ],
+      "input_ids": [
+        1,
+        9316,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "and"
+      ],
+      "input_ids": [
+        1,
+        263,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "relatives"
+      ],
+      "input_ids": [
+        1,
+        7798,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "have"
+      ],
+      "input_ids": [
+        1,
+        286,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "to"
+      ],
+      "input_ids": [
+        1,
+        264,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "work"
+      ],
+      "input_ids": [
+        1,
+        374,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "As"
+      ],
+      "input_ids": [
+        1,
+        463,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "many"
+      ],
+      "input_ids": [
+        1,
+        386,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "people"
+      ],
+      "input_ids": [
+        1,
+        355,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "realize"
+      ],
+      "input_ids": [
+        1,
+        2544,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        ","
+      ],
+      "input_ids": [
+        1,
+        366,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "a"
+      ],
+      "input_ids": [
+        1,
+        266,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Secondly"
+      ],
+      "input_ids": [
+        1,
+        13562,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        ","
+      ],
+      "input_ids": [
+        1,
+        366,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "it"
+      ],
+      "input_ids": [
+        1,
+        278,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "can"
+      ],
+      "input_ids": [
+        1,
+        295,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "avoid"
+      ],
+      "input_ids": [
+        1,
+        1662,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "genetic"
+      ],
+      "input_ids": [
+        1,
+        5544,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "One"
+      ],
+      "input_ids": [
+        1,
+        593,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "may"
+      ],
+      "input_ids": [
+        1,
+        372,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "think"
+      ],
+      "input_ids": [
+        1,
+        428,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "that"
+      ],
+      "input_ids": [
+        1,
+        272,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "if"
+      ],
+      "input_ids": [
+        1,
+        337,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "If"
+      ],
+      "input_ids": [
+        1,
+        369,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "parents"
+      ],
+      "input_ids": [
+        1,
+        1203,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "know"
+      ],
+      "input_ids": [
+        1,
+        391,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "that"
+      ],
+      "input_ids": [
+        1,
+        272,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "one"
+      ],
+      "input_ids": [
+        1,
+        311,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "We"
+      ],
+      "input_ids": [
+        1,
+        345,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "used"
+      ],
+      "input_ids": [
+        1,
+        427,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "to"
+      ],
+      "input_ids": [
+        1,
+        264,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "send"
+      ],
+      "input_ids": [
+        1,
+        1339,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "wishes"
+      ],
+      "input_ids": [
+        1,
+        5449,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "cards"
+      ],
+      "input_ids": [
+        1,
+        1908,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Through"
+      ],
+      "input_ids": [
+        1,
+        3492,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "social"
+      ],
+      "input_ids": [
+        1,
+        728,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "media"
+      ],
+      "input_ids": [
+        1,
+        806,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "sites"
+      ],
+      "input_ids": [
+        1,
+        1480,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        ","
+      ],
+      "input_ids": [
+        1,
+        366,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "If"
+      ],
+      "input_ids": [
+        1,
+        369,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "you"
+      ],
+      "input_ids": [
+        1,
+        274,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "have"
+      ],
+      "input_ids": [
+        1,
+        286,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "n't"
+      ],
+      "input_ids": [
+        1,
+        2030,
+        280,
+        297,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "undergone"
+      ],
+      "input_ids": [
+        1,
+        17699,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Photos"
+      ],
+      "input_ids": [
+        1,
+        9187,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "and"
+      ],
+      "input_ids": [
+        1,
+        263,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "informations"
+      ],
+      "input_ids": [
+        1,
+        439,
+        268,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "retrieved"
+      ],
+      "input_ids": [
+        1,
+        19619,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "from"
+      ],
+      "input_ids": [
+        1,
+        292,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "their"
+      ],
+      "input_ids": [
+        1,
+        308,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Those"
+      ],
+      "input_ids": [
+        1,
+        2356,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "who"
+      ],
+      "input_ids": [
+        1,
+        328,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "are"
+      ],
+      "input_ids": [
+        1,
+        281,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "born"
+      ],
+      "input_ids": [
+        1,
+        1338,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "into"
+      ],
+      "input_ids": [
+        1,
+        352,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "a"
+      ],
+      "input_ids": [
+        1,
+        266,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Every"
+      ],
+      "input_ids": [
+        1,
+        2063,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "choice"
+      ],
+      "input_ids": [
+        1,
+        1141,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "we"
+      ],
+      "input_ids": [
+        1,
+        301,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "have"
+      ],
+      "input_ids": [
+        1,
+        286,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "made"
+      ],
+      "input_ids": [
+        1,
+        412,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "may"
+      ],
+      "input_ids": [
+        1,
+        372,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "The"
+      ],
+      "input_ids": [
+        1,
+        279,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "woman"
+      ],
+      "input_ids": [
+        1,
+        1220,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "did"
+      ],
+      "input_ids": [
+        1,
+        464,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "not"
+      ],
+      "input_ids": [
+        1,
+        298,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "know"
+      ],
+      "input_ids": [
+        1,
+        391,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "People"
+      ],
+      "input_ids": [
+        1,
+        1792,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "should"
+      ],
+      "input_ids": [
+        1,
+        403,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "avoid"
+      ],
+      "input_ids": [
+        1,
+        1662,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "misuse"
+      ],
+      "input_ids": [
+        1,
+        17175,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "of"
+      ],
+      "input_ids": [
+        1,
+        265,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "We"
+      ],
+      "input_ids": [
+        1,
+        345,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "may"
+      ],
+      "input_ids": [
+        1,
+        372,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "in"
+      ],
+      "input_ids": [
+        1,
+        267,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "actual"
+      ],
+      "input_ids": [
+        1,
+        1854,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "fact"
+      ],
+      "input_ids": [
+        1,
+        713,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "communicating"
+      ],
+      "input_ids": [
+        1,
+        10458,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "In"
+      ],
+      "input_ids": [
+        1,
+        344,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "a"
+      ],
+      "input_ids": [
+        1,
+        266,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "nutshell"
+      ],
+      "input_ids": [
+        1,
+        27844,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        ","
+      ],
+      "input_ids": [
+        1,
+        366,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "a"
+      ],
+      "input_ids": [
+        1,
+        266,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "carrier"
+      ],
+      "input_ids": [
+        1,
+        5801,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "However"
+      ],
+      "input_ids": [
+        1,
+        672,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        ","
+      ],
+      "input_ids": [
+        1,
+        366,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "they"
+      ],
+      "input_ids": [
+        1,
+        306,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "can"
+      ],
+      "input_ids": [
+        1,
+        295,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "avoid"
+      ],
+      "input_ids": [
+        1,
+        1662,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "It"
+      ],
+      "input_ids": [
+        1,
+        325,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "can"
+      ],
+      "input_ids": [
+        1,
+        295,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "make"
+      ],
+      "input_ids": [
+        1,
+        365,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "our"
+      ],
+      "input_ids": [
+        1,
+        316,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "life"
+      ],
+      "input_ids": [
+        1,
+        432,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "simpler"
+      ],
+      "input_ids": [
+        1,
+        9237,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Nowadays"
+      ],
+      "input_ids": [
+        1,
+        15343,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        ","
+      ],
+      "input_ids": [
+        1,
+        366,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "even"
+      ],
+      "input_ids": [
+        1,
+        402,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "some"
+      ],
+      "input_ids": [
+        1,
+        347,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "companies"
+      ],
+      "input_ids": [
+        1,
+        766,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "conduct"
+      ],
+      "input_ids": [
+        1,
+        3360,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "From"
+      ],
+      "input_ids": [
+        1,
+        1007,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "a"
+      ],
+      "input_ids": [
+        1,
+        266,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "practitioner"
+      ],
+      "input_ids": [
+        1,
+        11427,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "'s"
+      ],
+      "input_ids": [
+        1,
+        382,
+        268,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "perspective"
+      ],
+      "input_ids": [
+        1,
+        2792,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "these"
+      ],
+      "input_ids": [
+        1,
+        378,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "In"
+      ],
+      "input_ids": [
+        1,
+        344,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "retrospect"
+      ],
+      "input_ids": [
+        1,
+        30457,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        ","
+      ],
+      "input_ids": [
+        1,
+        366,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "its"
+      ],
+      "input_ids": [
+        1,
+        359,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "is"
+      ],
+      "input_ids": [
+        1,
+        269,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "also"
+      ],
+      "input_ids": [
+        1,
+        327,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "It"
+      ],
+      "input_ids": [
+        1,
+        325,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "seems"
+      ],
+      "input_ids": [
+        1,
+        1015,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "that"
+      ],
+      "input_ids": [
+        1,
+        272,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "people"
+      ],
+      "input_ids": [
+        1,
+        355,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "build"
+      ],
+      "input_ids": [
+        1,
+        1044,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "a"
+      ],
+      "input_ids": [
+        1,
+        266,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "From"
+      ],
+      "input_ids": [
+        1,
+        1007,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "some"
+      ],
+      "input_ids": [
+        1,
+        347,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "points"
+      ],
+      "input_ids": [
+        1,
+        911,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "of"
+      ],
+      "input_ids": [
+        1,
+        265,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "view"
+      ],
+      "input_ids": [
+        1,
+        866,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        ","
+      ],
+      "input_ids": [
+        1,
+        366,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Some"
+      ],
+      "input_ids": [
+        1,
+        879,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "people"
+      ],
+      "input_ids": [
+        1,
+        355,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "spend"
+      ],
+      "input_ids": [
+        1,
+        1446,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "a"
+      ],
+      "input_ids": [
+        1,
+        266,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "lot"
+      ],
+      "input_ids": [
+        1,
+        509,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "of"
+      ],
+      "input_ids": [
+        1,
+        265,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "This"
+      ],
+      "input_ids": [
+        1,
+        329,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "essay"
+      ],
+      "input_ids": [
+        1,
+        2415,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "will"
+      ],
+      "input_ids": [
+        1,
+        296,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "discuss"
+      ],
+      "input_ids": [
+        1,
+        2065,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "reasons"
+      ],
+      "input_ids": [
+        1,
+        1725,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Thus"
+      ],
+      "input_ids": [
+        1,
+        3348,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        ","
+      ],
+      "input_ids": [
+        1,
+        366,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "advice"
+      ],
+      "input_ids": [
+        1,
+        1678,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "from"
+      ],
+      "input_ids": [
+        1,
+        292,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "hospital"
+      ],
+      "input_ids": [
+        1,
+        2096,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "plays"
+      ],
+      "input_ids": [
+        1,
+        2787,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "That"
+      ],
+      "input_ids": [
+        1,
+        512,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "plays"
+      ],
+      "input_ids": [
+        1,
+        2787,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "an"
+      ],
+      "input_ids": [
+        1,
+        299,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "important"
+      ],
+      "input_ids": [
+        1,
+        539,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "role"
+      ],
+      "input_ids": [
+        1,
+        985,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "in"
+      ],
+      "input_ids": [
+        1,
+        267,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "One"
+      ],
+      "input_ids": [
+        1,
+        593,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "can"
+      ],
+      "input_ids": [
+        1,
+        295,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "not"
+      ],
+      "input_ids": [
+        1,
+        298,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "truly"
+      ],
+      "input_ids": [
+        1,
+        1610,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "show"
+      ],
+      "input_ids": [
+        1,
+        553,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "their"
+      ],
+      "input_ids": [
+        1,
+        308,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Secondly"
+      ],
+      "input_ids": [
+        1,
+        13562,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        ","
+      ],
+      "input_ids": [
+        1,
+        366,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "without"
+      ],
+      "input_ids": [
+        1,
+        497,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "truly"
+      ],
+      "input_ids": [
+        1,
+        1610,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "communication"
+      ],
+      "input_ids": [
+        1,
+        2001,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "With"
+      ],
+      "input_ids": [
+        1,
+        559,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "huge"
+      ],
+      "input_ids": [
+        1,
+        1288,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "amount"
+      ],
+      "input_ids": [
+        1,
+        906,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "of"
+      ],
+      "input_ids": [
+        1,
+        265,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "cost"
+      ],
+      "input_ids": [
+        1,
+        751,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Families"
+      ],
+      "input_ids": [
+        1,
+        13265,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "give"
+      ],
+      "input_ids": [
+        1,
+        527,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "you"
+      ],
+      "input_ids": [
+        1,
+        274,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "courage"
+      ],
+      "input_ids": [
+        1,
+        7253,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "and"
+      ],
+      "input_ids": [
+        1,
+        263,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "The"
+      ],
+      "input_ids": [
+        1,
+        279,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "first"
+      ],
+      "input_ids": [
+        1,
+        362,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "one"
+      ],
+      "input_ids": [
+        1,
+        311,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "is"
+      ],
+      "input_ids": [
+        1,
+        269,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "importance"
+      ],
+      "input_ids": [
+        1,
+        2558,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "They"
+      ],
+      "input_ids": [
+        1,
+        450,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "may"
+      ],
+      "input_ids": [
+        1,
+        372,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "do"
+      ],
+      "input_ids": [
+        1,
+        333,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "not"
+      ],
+      "input_ids": [
+        1,
+        298,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "want"
+      ],
+      "input_ids": [
+        1,
+        409,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "this"
+      ],
+      "input_ids": [
+        1,
+        291,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Many"
+      ],
+      "input_ids": [
+        1,
+        1304,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "of"
+      ],
+      "input_ids": [
+        1,
+        265,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "teenagers"
+      ],
+      "input_ids": [
+        1,
+        10199,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "today"
+      ],
+      "input_ids": [
+        1,
+        561,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "claimed"
+      ],
+      "input_ids": [
+        1,
+        3484,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Last"
+      ],
+      "input_ids": [
+        1,
+        1899,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "but"
+      ],
+      "input_ids": [
+        1,
+        304,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "not"
+      ],
+      "input_ids": [
+        1,
+        298,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "least"
+      ],
+      "input_ids": [
+        1,
+        668,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        ","
+      ],
+      "input_ids": [
+        1,
+        366,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "though"
+      ],
+      "input_ids": [
+        1,
+        651,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "When"
+      ],
+      "input_ids": [
+        1,
+        486,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "our"
+      ],
+      "input_ids": [
+        1,
+        316,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "phones"
+      ],
+      "input_ids": [
+        1,
+        4423,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "are"
+      ],
+      "input_ids": [
+        1,
+        281,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "accidentally"
+      ],
+      "input_ids": [
+        1,
+        10500,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "done"
+      ],
+      "input_ids": [
+        1,
+        619,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Advantages"
+      ],
+      "input_ids": [
+        1,
+        45674,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "and"
+      ],
+      "input_ids": [
+        1,
+        263,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "disadvantages"
+      ],
+      "input_ids": [
+        1,
+        18983,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "of"
+      ],
+      "input_ids": [
+        1,
+        265,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "using"
+      ],
+      "input_ids": [
+        1,
+        478,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "social"
+      ],
+      "input_ids": [
+        1,
+        728,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Not"
+      ],
+      "input_ids": [
+        1,
+        951,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "only"
+      ],
+      "input_ids": [
+        1,
+        364,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "phone"
+      ],
+      "input_ids": [
+        1,
+        932,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "did"
+      ],
+      "input_ids": [
+        1,
+        464,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "For"
+      ],
+      "input_ids": [
+        1,
+        434,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "example"
+      ],
+      "input_ids": [
+        1,
+        738,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        ","
+      ],
+      "input_ids": [
+        1,
+        366,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "if"
+      ],
+      "input_ids": [
+        1,
+        337,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "a"
+      ],
+      "input_ids": [
+        1,
+        266,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "carrier"
+      ],
+      "input_ids": [
+        1,
+        5801,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "After"
+      ],
+      "input_ids": [
+        1,
+        643,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "he"
+      ],
+      "input_ids": [
+        1,
+        313,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "takes"
+      ],
+      "input_ids": [
+        1,
+        1046,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "test"
+      ],
+      "input_ids": [
+        1,
+        1010,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "and"
+      ],
+      "input_ids": [
+        1,
+        263,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Nevertheless"
+      ],
+      "input_ids": [
+        1,
+        7448,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        ","
+      ],
+      "input_ids": [
+        1,
+        366,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "it"
+      ],
+      "input_ids": [
+        1,
+        278,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "will"
+      ],
+      "input_ids": [
+        1,
+        296,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "depend"
+      ],
+      "input_ids": [
+        1,
+        5120,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "on"
+      ],
+      "input_ids": [
+        1,
+        277,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Therefore"
+      ],
+      "input_ids": [
+        1,
+        3089,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        ","
+      ],
+      "input_ids": [
+        1,
+        366,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "social"
+      ],
+      "input_ids": [
+        1,
+        728,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "media"
+      ],
+      "input_ids": [
+        1,
+        806,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "is"
+      ],
+      "input_ids": [
+        1,
+        269,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "They"
+      ],
+      "input_ids": [
+        1,
+        450,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "may"
+      ],
+      "input_ids": [
+        1,
+        372,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "feel"
+      ],
+      "input_ids": [
+        1,
+        551,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "uncomfortable"
+      ],
+      "input_ids": [
+        1,
+        7084,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "when"
+      ],
+      "input_ids": [
+        1,
+        335,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "they"
+      ],
+      "input_ids": [
+        1,
+        306,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "The"
+      ],
+      "input_ids": [
+        1,
+        279,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "advantage"
+      ],
+      "input_ids": [
+        1,
+        1951,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "and"
+      ],
+      "input_ids": [
+        1,
+        263,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "disadvantage"
+      ],
+      "input_ids": [
+        1,
+        16715,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "of"
+      ],
+      "input_ids": [
+        1,
+        265,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "social"
+      ],
+      "input_ids": [
+        1,
+        728,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Howard"
+      ],
+      "input_ids": [
+        1,
+        5901,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Garner"
+      ],
+      "input_ids": [
+        1,
+        29918,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "studied"
+      ],
+      "input_ids": [
+        1,
+        4345,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "effect"
+      ],
+      "input_ids": [
+        1,
+        1290,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "of"
+      ],
+      "input_ids": [
+        1,
+        265,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Thus"
+      ],
+      "input_ids": [
+        1,
+        3348,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "I"
+      ],
+      "input_ids": [
+        1,
+        273,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "believe"
+      ],
+      "input_ids": [
+        1,
+        770,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "that"
+      ],
+      "input_ids": [
+        1,
+        272,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "social"
+      ],
+      "input_ids": [
+        1,
+        728,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "media"
+      ],
+      "input_ids": [
+        1,
+        806,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Social"
+      ],
+      "input_ids": [
+        1,
+        2491,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "media"
+      ],
+      "input_ids": [
+        1,
+        806,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "makes"
+      ],
+      "input_ids": [
+        1,
+        682,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "our"
+      ],
+      "input_ids": [
+        1,
+        316,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "life"
+      ],
+      "input_ids": [
+        1,
+        432,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "patten"
+      ],
+      "input_ids": [
+        1,
+        845,
+        63244,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "The"
+      ],
+      "input_ids": [
+        1,
+        279,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "idea"
+      ],
+      "input_ids": [
+        1,
+        781,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "of"
+      ],
+      "input_ids": [
+        1,
+        265,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "searching"
+      ],
+      "input_ids": [
+        1,
+        3283,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "for"
+      ],
+      "input_ids": [
+        1,
+        270,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "democracy"
+      ],
+      "input_ids": [
+        1,
+        6053,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "However"
+      ],
+      "input_ids": [
+        1,
+        672,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        ","
+      ],
+      "input_ids": [
+        1,
+        366,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "its"
+      ],
+      "input_ids": [
+        1,
+        359,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "disadvantages"
+      ],
+      "input_ids": [
+        1,
+        18983,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "also"
+      ],
+      "input_ids": [
+        1,
+        327,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "can"
+      ],
+      "input_ids": [
+        1,
+        295,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "How"
+      ],
+      "input_ids": [
+        1,
+        577,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "do"
+      ],
+      "input_ids": [
+        1,
+        333,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "social"
+      ],
+      "input_ids": [
+        1,
+        728,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "media"
+      ],
+      "input_ids": [
+        1,
+        806,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "help"
+      ],
+      "input_ids": [
+        1,
+        408,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "change"
+      ],
+      "input_ids": [
+        1,
+        575,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Nowadays"
+      ],
+      "input_ids": [
+        1,
+        15343,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        ","
+      ],
+      "input_ids": [
+        1,
+        366,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "use"
+      ],
+      "input_ids": [
+        1,
+        380,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "of"
+      ],
+      "input_ids": [
+        1,
+        265,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Social"
+      ],
+      "input_ids": [
+        1,
+        2491,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "media"
+      ],
+      "input_ids": [
+        1,
+        806,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "provides"
+      ],
+      "input_ids": [
+        1,
+        888,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "people"
+      ],
+      "input_ids": [
+        1,
+        355,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "with"
+      ],
+      "input_ids": [
+        1,
+        275,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Nowadays"
+      ],
+      "input_ids": [
+        1,
+        15343,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        ","
+      ],
+      "input_ids": [
+        1,
+        366,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "advancement"
+      ],
+      "input_ids": [
+        1,
+        12024,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "of"
+      ],
+      "input_ids": [
+        1,
+        265,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "technologies"
+      ],
+      "input_ids": [
+        1,
+        2737,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "They"
+      ],
+      "input_ids": [
+        1,
+        450,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "are"
+      ],
+      "input_ids": [
+        1,
+        281,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "just"
+      ],
+      "input_ids": [
+        1,
+        348,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "scrolling"
+      ],
+      "input_ids": [
+        1,
+        20912,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "down"
+      ],
+      "input_ids": [
+        1,
+        444,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "pages"
+      ],
+      "input_ids": [
+        1,
+        1669,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "It"
+      ],
+      "input_ids": [
+        1,
+        325,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "is"
+      ],
+      "input_ids": [
+        1,
+        269,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "easier"
+      ],
+      "input_ids": [
+        1,
+        1660,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "for"
+      ],
+      "input_ids": [
+        1,
+        270,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "people"
+      ],
+      "input_ids": [
+        1,
+        355,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "to"
+      ],
+      "input_ids": [
+        1,
+        264,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "For"
+      ],
+      "input_ids": [
+        1,
+        434,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "an"
+      ],
+      "input_ids": [
+        1,
+        299,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "example"
+      ],
+      "input_ids": [
+        1,
+        738,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        ","
+      ],
+      "input_ids": [
+        1,
+        366,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "if"
+      ],
+      "input_ids": [
+        1,
+        337,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "we"
+      ],
+      "input_ids": [
+        1,
+        301,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "This"
+      ],
+      "input_ids": [
+        1,
+        329,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "approaches"
+      ],
+      "input_ids": [
+        1,
+        4240,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "help"
+      ],
+      "input_ids": [
+        1,
+        408,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "parents"
+      ],
+      "input_ids": [
+        1,
+        1203,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "to"
+      ],
+      "input_ids": [
+        1,
+        264,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "His"
+      ],
+      "input_ids": [
+        1,
+        855,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "relatives"
+      ],
+      "input_ids": [
+        1,
+        7798,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "can"
+      ],
+      "input_ids": [
+        1,
+        295,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "then"
+      ],
+      "input_ids": [
+        1,
+        393,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "take"
+      ],
+      "input_ids": [
+        1,
+        413,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "measures"
+      ],
+      "input_ids": [
+        1,
+        2588,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Updated"
+      ],
+      "input_ids": [
+        1,
+        12866,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "news"
+      ],
+      "input_ids": [
+        1,
+        984,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "people"
+      ],
+      "input_ids": [
+        1,
+        355,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "care"
+      ],
+      "input_ids": [
+        1,
+        599,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "about"
+      ],
+      "input_ids": [
+        1,
+        314,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "can"
+      ],
+      "input_ids": [
+        1,
+        295,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Having"
+      ],
+      "input_ids": [
+        1,
+        3014,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "to"
+      ],
+      "input_ids": [
+        1,
+        264,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "meet"
+      ],
+      "input_ids": [
+        1,
+        957,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "and"
+      ],
+      "input_ids": [
+        1,
+        263,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "interact"
+      ],
+      "input_ids": [
+        1,
+        5617,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "for"
+      ],
+      "input_ids": [
+        1,
+        270,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "It"
+      ],
+      "input_ids": [
+        1,
+        325,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "consists"
+      ],
+      "input_ids": [
+        1,
+        4091,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "of"
+      ],
+      "input_ids": [
+        1,
+        265,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "function"
+      ],
+      "input_ids": [
+        1,
+        1571,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "of"
+      ],
+      "input_ids": [
+        1,
+        265,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Therefore"
+      ],
+      "input_ids": [
+        1,
+        3089,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        ","
+      ],
+      "input_ids": [
+        1,
+        366,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "some"
+      ],
+      "input_ids": [
+        1,
+        347,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "carriers"
+      ],
+      "input_ids": [
+        1,
+        9106,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "will"
+      ],
+      "input_ids": [
+        1,
+        296,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "have"
+      ],
+      "input_ids": [
+        1,
+        286,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "However"
+      ],
+      "input_ids": [
+        1,
+        672,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        ","
+      ],
+      "input_ids": [
+        1,
+        366,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "is"
+      ],
+      "input_ids": [
+        1,
+        269,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "it"
+      ],
+      "input_ids": [
+        1,
+        278,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "same"
+      ],
+      "input_ids": [
+        1,
+        454,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "All-in-all"
+      ],
+      "input_ids": [
+        1,
+        545,
+        271,
+        547,
+        271,
+        3068,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        0,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        ","
+      ],
+      "input_ids": [
+        1,
+        366,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "it"
+      ],
+      "input_ids": [
+        1,
+        278,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "depends"
+      ],
+      "input_ids": [
+        1,
+        3898,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "on"
+      ],
+      "input_ids": [
+        1,
+        277,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "individual"
+      ],
+      "input_ids": [
+        1,
+        1056,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Substantial"
+      ],
+      "input_ids": [
+        1,
+        65626,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "cost"
+      ],
+      "input_ids": [
+        1,
+        751,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "is"
+      ],
+      "input_ids": [
+        1,
+        269,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "saved"
+      ],
+      "input_ids": [
+        1,
+        3481,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "without"
+      ],
+      "input_ids": [
+        1,
+        497,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "I"
+      ],
+      "input_ids": [
+        1,
+        273,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "do"
+      ],
+      "input_ids": [
+        1,
+        333,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "think"
+      ],
+      "input_ids": [
+        1,
+        428,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "there"
+      ],
+      "input_ids": [
+        1,
+        343,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "is"
+      ],
+      "input_ids": [
+        1,
+        269,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "difference"
+      ],
+      "input_ids": [
+        1,
+        1478,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "The"
+      ],
+      "input_ids": [
+        1,
+        279,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Impact"
+      ],
+      "input_ids": [
+        1,
+        9038,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Of"
+      ],
+      "input_ids": [
+        1,
+        1071,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Social"
+      ],
+      "input_ids": [
+        1,
+        2491,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Media"
+      ],
+      "input_ids": [
+        1,
+        2916,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "This"
+      ],
+      "input_ids": [
+        1,
+        329,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "skill"
+      ],
+      "input_ids": [
+        1,
+        3411,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "requires"
+      ],
+      "input_ids": [
+        1,
+        1956,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "practices"
+      ],
+      "input_ids": [
+        1,
+        2348,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "and"
+      ],
+      "input_ids": [
+        1,
+        263,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "can"
+      ],
+      "input_ids": [
+        1,
+        295,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "What"
+      ],
+      "input_ids": [
+        1,
+        458,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "'s"
+      ],
+      "input_ids": [
+        1,
+        382,
+        268,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "more"
+      ],
+      "input_ids": [
+        1,
+        310,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        ","
+      ],
+      "input_ids": [
+        1,
+        366,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "various"
+      ],
+      "input_ids": [
+        1,
+        847,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "of"
+      ],
+      "input_ids": [
+        1,
+        265,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Advantages"
+      ],
+      "input_ids": [
+        1,
+        45674,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "and"
+      ],
+      "input_ids": [
+        1,
+        263,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "disadvantages"
+      ],
+      "input_ids": [
+        1,
+        18983,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "of"
+      ],
+      "input_ids": [
+        1,
+        265,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "using"
+      ],
+      "input_ids": [
+        1,
+        478,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "social"
+      ],
+      "input_ids": [
+        1,
+        728,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "If"
+      ],
+      "input_ids": [
+        1,
+        369,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "certain"
+      ],
+      "input_ids": [
+        1,
+        991,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "disease"
+      ],
+      "input_ids": [
+        1,
+        1682,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "genetic"
+      ],
+      "input_ids": [
+        1,
+        5544,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "test"
+      ],
+      "input_ids": [
+        1,
+        1010,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "is"
+      ],
+      "input_ids": [
+        1,
+        269,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "However,there"
+      ],
+      "input_ids": [
+        1,
+        672,
+        261,
+        7638,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "are"
+      ],
+      "input_ids": [
+        1,
+        281,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "still"
+      ],
+      "input_ids": [
+        1,
+        449,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "people"
+      ],
+      "input_ids": [
+        1,
+        355,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "against"
+      ],
+      "input_ids": [
+        1,
+        532,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Once"
+      ],
+      "input_ids": [
+        1,
+        1414,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "you"
+      ],
+      "input_ids": [
+        1,
+        274,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "suffer"
+      ],
+      "input_ids": [
+        1,
+        4492,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "from"
+      ],
+      "input_ids": [
+        1,
+        292,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "cancer"
+      ],
+      "input_ids": [
+        1,
+        1771,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        ","
+      ],
+      "input_ids": [
+        1,
+        366,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "They"
+      ],
+      "input_ids": [
+        1,
+        450,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "pointed"
+      ],
+      "input_ids": [
+        1,
+        4257,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "that"
+      ],
+      "input_ids": [
+        1,
+        272,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "actually"
+      ],
+      "input_ids": [
+        1,
+        675,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "social"
+      ],
+      "input_ids": [
+        1,
+        728,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "media"
+      ],
+      "input_ids": [
+        1,
+        806,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "And"
+      ],
+      "input_ids": [
+        1,
+        414,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "information"
+      ],
+      "input_ids": [
+        1,
+        439,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "collected"
+      ],
+      "input_ids": [
+        1,
+        3422,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "may"
+      ],
+      "input_ids": [
+        1,
+        372,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "not"
+      ],
+      "input_ids": [
+        1,
+        298,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "It"
+      ],
+      "input_ids": [
+        1,
+        325,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "means"
+      ],
+      "input_ids": [
+        1,
+        666,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "that"
+      ],
+      "input_ids": [
+        1,
+        272,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "one"
+      ],
+      "input_ids": [
+        1,
+        311,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "can"
+      ],
+      "input_ids": [
+        1,
+        295,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "not"
+      ],
+      "input_ids": [
+        1,
+        298,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "More"
+      ],
+      "input_ids": [
+        1,
+        1366,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "and"
+      ],
+      "input_ids": [
+        1,
+        263,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "more"
+      ],
+      "input_ids": [
+        1,
+        310,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "young"
+      ],
+      "input_ids": [
+        1,
+        856,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "people"
+      ],
+      "input_ids": [
+        1,
+        355,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "tend"
+      ],
+      "input_ids": [
+        1,
+        2670,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "And"
+      ],
+      "input_ids": [
+        1,
+        414,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "try"
+      ],
+      "input_ids": [
+        1,
+        687,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "to"
+      ],
+      "input_ids": [
+        1,
+        264,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "bypass"
+      ],
+      "input_ids": [
+        1,
+        13659,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "shortcomings"
+      ],
+      "input_ids": [
+        1,
+        22054,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "In"
+      ],
+      "input_ids": [
+        1,
+        344,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "conclusion"
+      ],
+      "input_ids": [
+        1,
+        4533,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        ","
+      ],
+      "input_ids": [
+        1,
+        366,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "use"
+      ],
+      "input_ids": [
+        1,
+        380,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "of"
+      ],
+      "input_ids": [
+        1,
+        265,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Many"
+      ],
+      "input_ids": [
+        1,
+        1304,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "people"
+      ],
+      "input_ids": [
+        1,
+        355,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "are"
+      ],
+      "input_ids": [
+        1,
+        281,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "very"
+      ],
+      "input_ids": [
+        1,
+        379,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "brave"
+      ],
+      "input_ids": [
+        1,
+        8633,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "in"
+      ],
+      "input_ids": [
+        1,
+        267,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "However"
+      ],
+      "input_ids": [
+        1,
+        672,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        ","
+      ],
+      "input_ids": [
+        1,
+        366,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "we"
+      ],
+      "input_ids": [
+        1,
+        301,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "get"
+      ],
+      "input_ids": [
+        1,
+        350,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "less"
+      ],
+      "input_ids": [
+        1,
+        625,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "chance"
+      ],
+      "input_ids": [
+        1,
+        1177,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Secondly"
+      ],
+      "input_ids": [
+        1,
+        13562,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        ","
+      ],
+      "input_ids": [
+        1,
+        366,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "although"
+      ],
+      "input_ids": [
+        1,
+        1616,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "social"
+      ],
+      "input_ids": [
+        1,
+        728,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "network"
+      ],
+      "input_ids": [
+        1,
+        1191,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "takes"
+      ],
+      "input_ids": [
+        1,
+        1046,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "It"
+      ],
+      "input_ids": [
+        1,
+        325,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "might"
+      ],
+      "input_ids": [
+        1,
+        520,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "not"
+      ],
+      "input_ids": [
+        1,
+        298,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "be"
+      ],
+      "input_ids": [
+        1,
+        282,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "accurate"
+      ],
+      "input_ids": [
+        1,
+        3027,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "to"
+      ],
+      "input_ids": [
+        1,
+        264,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "These"
+      ],
+      "input_ids": [
+        1,
+        606,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "sites"
+      ],
+      "input_ids": [
+        1,
+        1480,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "play"
+      ],
+      "input_ids": [
+        1,
+        612,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "role"
+      ],
+      "input_ids": [
+        1,
+        985,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "of"
+      ],
+      "input_ids": [
+        1,
+        265,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Then"
+      ],
+      "input_ids": [
+        1,
+        1060,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "relatives"
+      ],
+      "input_ids": [
+        1,
+        7798,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "can"
+      ],
+      "input_ids": [
+        1,
+        295,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "prepare"
+      ],
+      "input_ids": [
+        1,
+        2716,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "themselves"
+      ],
+      "input_ids": [
+        1,
+        1147,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Nowadays"
+      ],
+      "input_ids": [
+        1,
+        15343,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        ","
+      ],
+      "input_ids": [
+        1,
+        366,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "people"
+      ],
+      "input_ids": [
+        1,
+        355,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "not"
+      ],
+      "input_ids": [
+        1,
+        298,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "only"
+      ],
+      "input_ids": [
+        1,
+        364,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "pursuit"
+      ],
+      "input_ids": [
+        1,
+        8932,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Nowadays"
+      ],
+      "input_ids": [
+        1,
+        15343,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        ","
+      ],
+      "input_ids": [
+        1,
+        366,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "people"
+      ],
+      "input_ids": [
+        1,
+        355,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "not"
+      ],
+      "input_ids": [
+        1,
+        298,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "only"
+      ],
+      "input_ids": [
+        1,
+        364,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "pursuit"
+      ],
+      "input_ids": [
+        1,
+        8932,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "We"
+      ],
+      "input_ids": [
+        1,
+        345,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "can"
+      ],
+      "input_ids": [
+        1,
+        295,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "know"
+      ],
+      "input_ids": [
+        1,
+        391,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "more"
+      ],
+      "input_ids": [
+        1,
+        310,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "news"
+      ],
+      "input_ids": [
+        1,
+        984,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "and"
+      ],
+      "input_ids": [
+        1,
+        263,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "First"
+      ],
+      "input_ids": [
+        1,
+        1244,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "and"
+      ],
+      "input_ids": [
+        1,
+        263,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "foremost"
+      ],
+      "input_ids": [
+        1,
+        10926,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        ","
+      ],
+      "input_ids": [
+        1,
+        366,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "all"
+      ],
+      "input_ids": [
+        1,
+        305,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "social"
+      ],
+      "input_ids": [
+        1,
+        728,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "The"
+      ],
+      "input_ids": [
+        1,
+        279,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "users"
+      ],
+      "input_ids": [
+        1,
+        1133,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "of"
+      ],
+      "input_ids": [
+        1,
+        265,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "every"
+      ],
+      "input_ids": [
+        1,
+        469,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "social"
+      ],
+      "input_ids": [
+        1,
+        728,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "media"
+      ],
+      "input_ids": [
+        1,
+        806,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "The"
+      ],
+      "input_ids": [
+        1,
+        279,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "more"
+      ],
+      "input_ids": [
+        1,
+        310,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "time"
+      ],
+      "input_ids": [
+        1,
+        326,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "we"
+      ],
+      "input_ids": [
+        1,
+        301,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "spend"
+      ],
+      "input_ids": [
+        1,
+        1446,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "on"
+      ],
+      "input_ids": [
+        1,
+        277,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "If"
+      ],
+      "input_ids": [
+        1,
+        369,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "there"
+      ],
+      "input_ids": [
+        1,
+        343,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "is"
+      ],
+      "input_ids": [
+        1,
+        269,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "a"
+      ],
+      "input_ids": [
+        1,
+        266,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "joke"
+      ],
+      "input_ids": [
+        1,
+        6975,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "on"
+      ],
+      "input_ids": [
+        1,
+        277,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "When"
+      ],
+      "input_ids": [
+        1,
+        486,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "their"
+      ],
+      "input_ids": [
+        1,
+        308,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "children"
+      ],
+      "input_ids": [
+        1,
+        572,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "become"
+      ],
+      "input_ids": [
+        1,
+        638,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "teenagers"
+      ],
+      "input_ids": [
+        1,
+        10199,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        ","
+      ],
+      "input_ids": [
+        1,
+        366,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Moreover"
+      ],
+      "input_ids": [
+        1,
+        4682,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        ","
+      ],
+      "input_ids": [
+        1,
+        366,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "in"
+      ],
+      "input_ids": [
+        1,
+        267,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "world"
+      ],
+      "input_ids": [
+        1,
+        447,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "we"
+      ],
+      "input_ids": [
+        1,
+        301,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Firstly"
+      ],
+      "input_ids": [
+        1,
+        14121,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        ","
+      ],
+      "input_ids": [
+        1,
+        366,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "I"
+      ],
+      "input_ids": [
+        1,
+        273,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "believe"
+      ],
+      "input_ids": [
+        1,
+        770,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "most"
+      ],
+      "input_ids": [
+        1,
+        370,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "of"
+      ],
+      "input_ids": [
+        1,
+        265,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Nowadays"
+      ],
+      "input_ids": [
+        1,
+        15343,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        ","
+      ],
+      "input_ids": [
+        1,
+        366,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "thanks"
+      ],
+      "input_ids": [
+        1,
+        1644,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "to"
+      ],
+      "input_ids": [
+        1,
+        264,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "help"
+      ],
+      "input_ids": [
+        1,
+        408,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Not"
+      ],
+      "input_ids": [
+        1,
+        951,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "only"
+      ],
+      "input_ids": [
+        1,
+        364,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "that"
+      ],
+      "input_ids": [
+        1,
+        272,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        ","
+      ],
+      "input_ids": [
+        1,
+        366,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "new"
+      ],
+      "input_ids": [
+        1,
+        353,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "friends"
+      ],
+      "input_ids": [
+        1,
+        774,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "In"
+      ],
+      "input_ids": [
+        1,
+        344,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "my"
+      ],
+      "input_ids": [
+        1,
+        312,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "opinion"
+      ],
+      "input_ids": [
+        1,
+        2221,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        ","
+      ],
+      "input_ids": [
+        1,
+        366,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "responsibility"
+      ],
+      "input_ids": [
+        1,
+        2461,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "As"
+      ],
+      "input_ids": [
+        1,
+        463,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "case"
+      ],
+      "input_ids": [
+        1,
+        571,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "of"
+      ],
+      "input_ids": [
+        1,
+        265,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "health"
+      ],
+      "input_ids": [
+        1,
+        622,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "issue"
+      ],
+      "input_ids": [
+        1,
+        889,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "This"
+      ],
+      "input_ids": [
+        1,
+        329,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "is"
+      ],
+      "input_ids": [
+        1,
+        269,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "reasonable"
+      ],
+      "input_ids": [
+        1,
+        3092,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "since"
+      ],
+      "input_ids": [
+        1,
+        515,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "the"
+      ],
+      "input_ids": [
+        1,
+        262,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "exposure"
+      ],
+      "input_ids": [
+        1,
+        3534,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "café"
+      ],
+      "input_ids": [
+        1,
+        15924,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "naïve"
+      ],
+      "input_ids": [
+        1,
+        34972,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Zürich"
+      ],
+      "input_ids": [
+        1,
+        71875,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "résumé"
+      ],
+      "input_ids": [
+        1,
+        53850,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Ångström"
+      ],
+      "input_ids": [
+        1,
+        37483,
+        5900,
+        46011,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Ωμέγα"
+      ],
+      "input_ids": [
+        1,
+        86062,
+        13158,
+        45623,
+        24234,
+        14496,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        0,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "日本語"
+      ],
+      "input_ids": [
+        1,
+        507,
+        100868,
+        89387,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "中文"
+      ],
+      "input_ids": [
+        1,
+        507,
+        29575,
+        42728,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "한국어"
+      ],
+      "input_ids": [
+        1,
+        118120,
+        33251,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Привет"
+      ],
+      "input_ids": [
+        1,
+        88712,
+        71039,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "مرحبا"
+      ],
+      "input_ids": [
+        1,
+        507,
+        83406,
+        28629,
+        96887,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "ñ"
+      ],
+      "input_ids": [
+        1,
+        507,
+        37368,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "ﬁ"
+      ],
+      "input_ids": [
+        1,
+        507,
+        3,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "①"
+      ],
+      "input_ids": [
+        1,
+        507,
+        3,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Ⅻ"
+      ],
+      "input_ids": [
+        1,
+        507,
+        3,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "²"
+      ],
+      "input_ids": [
+        1,
+        507,
+        3,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "½"
+      ],
+      "input_ids": [
+        1,
+        507,
+        3,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "🚀"
+      ],
+      "input_ids": [
+        1,
+        507,
+        124758,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "👍🏽"
+      ],
+      "input_ids": [
+        1,
+        507,
+        117545,
+        122786,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "é"
+      ],
+      "input_ids": [
+        1,
+        14287,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Ä"
+      ],
+      "input_ids": [
+        1,
+        58213,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "ﬀ"
+      ],
+      "input_ids": [
+        1,
+        507,
+        3,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "ＡＢＣ"
+      ],
+      "input_ids": [
+        1,
+        507,
+        3,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "１２３"
+      ],
+      "input_ids": [
+        1,
+        507,
+        3,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "don't"
+      ],
+      "input_ids": [
+        1,
+        418,
+        280,
+        297,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "can't've"
+      ],
+      "input_ids": [
+        1,
+        295,
+        280,
+        297,
+        280,
+        415,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        0,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "U.S.A."
+      ],
+      "input_ids": [
+        1,
+        543,
+        260,
+        430,
+        260,
+        558,
+        260,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "co-operate"
+      ],
+      "input_ids": [
+        1,
+        1376,
+        271,
+        41758,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "re‑enter"
+      ],
+      "input_ids": [
+        1,
+        961,
+        3,
+        21857,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "naïve—dash"
+      ],
+      "input_ids": [
+        1,
+        34972,
+        644,
+        27489,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "3.14159"
+      ],
+      "input_ids": [
+        1,
+        404,
+        260,
+        2160,
+        27700,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "$1,000"
+      ],
+      "input_ids": [
+        1,
+        419,
+        435,
+        261,
+        528,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "#tag"
+      ],
+      "input_ids": [
+        1,
+        953,
+        16584,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "@user"
+      ],
+      "input_ids": [
+        1,
+        1944,
+        11576,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "https://x.io/a?b=1"
+      ],
+      "input_ids": [
+        1,
+        3597,
+        294,
+        320,
+        320,
+        982,
+        260,
+        4532,
+        320,
+        452,
+        302,
+        1285,
+        1510,
+        435,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "word…"
+      ],
+      "input_ids": [
+        1,
+        1180,
+        3,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "(paren)"
+      ],
+      "input_ids": [
+        1,
+        287,
+        10741,
+        1319,
+        285,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "[bracket]"
+      ],
+      "input_ids": [
+        1,
+        647,
+        107419,
+        592,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "{brace}"
+      ],
+      "input_ids": [
+        1,
+        13856,
+        75378,
+        14986,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "<tag>"
+      ],
+      "input_ids": [
+        1,
+        2569,
+        16584,
+        1504,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "a'b'c"
+      ],
+      "input_ids": [
+        1,
+        266,
+        280,
+        1285,
+        280,
+        1207,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        0,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Zürich's"
+      ],
+      "input_ids": [
+        1,
+        71875,
+        280,
+        268,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "rock-'n'-roll"
+      ],
+      "input_ids": [
+        1,
+        2174,
+        271,
+        280,
+        673,
+        280,
+        271,
+        15103,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "พินิจ"
+      ],
+      "input_ids": [
+        1,
+        507,
+        73904,
+        57202,
+        37477,
+        57202,
+        77858,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "Ἑλληνική"
+      ],
+      "input_ids": [
+        1,
+        507,
+        127070,
+        30613,
+        92824,
+        27550,
+        99256,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "חַי"
+      ],
+      "input_ids": [
+        1,
+        103926,
+        64173,
+        32717,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "संस्कृत"
+      ],
+      "input_ids": [
+        1,
+        44924,
+        36686,
+        91748,
+        38916,
+        120095,
+        42466,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "society"
+      ],
+      "input_ids": [
+        1,
+        1846,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "é"
+      ],
+      "input_ids": [
+        1,
+        14287,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "é"
+      ],
+      "input_ids": [
+        1,
+        14287,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "ﬁ"
+      ],
+      "input_ids": [
+        1,
+        507,
+        3,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "１２３"
+      ],
+      "input_ids": [
+        1,
+        507,
+        3,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "hello"
+      ],
+      "input_ids": [
+        1,
+        12018,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "ström"
+      ],
+      "input_ids": [
+        1,
+        507,
+        46011,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "café"
+      ],
+      "input_ids": [
+        1,
+        15924,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "words": [
+        "日本語"
+      ],
+      "input_ids": [
+        1,
+        507,
+        100868,
+        89387,
+        2
+      ],
+      "word_ids": [
+        null,
+        0,
+        0,
+        0,
+        null
+      ]
+    }
+  ]
+}
