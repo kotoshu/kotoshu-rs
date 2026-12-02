@@ -14,7 +14,11 @@ pub fn double_letter_fix(original: &str, suggestion: &str) -> bool {
     if (os.len() as isize - ss.len() as isize).abs() != 1 {
         return false;
     }
-    let (longer, shorter) = if os.len() > ss.len() { (&os, &ss) } else { (&ss, &os) };
+    let (longer, shorter) = if os.len() > ss.len() {
+        (&os, &ss)
+    } else {
+        (&ss, &os)
+    };
     for i in 0..longer.len().saturating_sub(1) {
         if longer[i] != longer[i + 1] {
             continue;
@@ -60,16 +64,10 @@ pub fn single_edit_op(original: &str, suggestion: &str) -> u8 {
             }
         }
         1 => 2,
-        2 => {
-            if subsequence_exactly_two(&os, &ss) {
-                // both ops are the same kind of keystroke miss (two
-                // dropped or two doubled letters:
-                // "containg"->"containing")
-                2
-            } else {
-                4
-            }
-        }
+        // both ops are the same kind of keystroke miss (two dropped or
+        // two doubled letters: "containg"->"containing")
+        2 if subsequence_exactly_two(&os, &ss) => 2,
+        2 => 4,
         _ => 4,
     }
 }
@@ -165,8 +163,17 @@ mod probe_tests {
     use super::*;
     #[test]
     fn probe_aab() {
-        println!("PROBE double_letter_fix(aaab..) aab->ab = {}", double_letter_fix("aab", "ab"));
-        println!("PROBE single_edit_op(aab, ab) = {}", single_edit_op("aab", "ab"));
-        println!("PROBE single_edit_op(aab, arab) = {}", single_edit_op("aab", "arab"));
+        println!(
+            "PROBE double_letter_fix(aaab..) aab->ab = {}",
+            double_letter_fix("aab", "ab")
+        );
+        println!(
+            "PROBE single_edit_op(aab, ab) = {}",
+            single_edit_op("aab", "ab")
+        );
+        println!(
+            "PROBE single_edit_op(aab, arab) = {}",
+            single_edit_op("aab", "arab")
+        );
     }
 }

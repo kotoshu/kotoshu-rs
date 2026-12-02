@@ -40,6 +40,11 @@ mod symspell {
     pub(crate) fn slate(_word: &str, _limit: usize) -> Vec<super::rank::Candidate> {
         Vec::new()
     }
+    /// No embedded frequency index in wasm builds — the enhanced score
+    /// falls back to the frequency bonus.
+    pub(crate) fn rank_of(_word: &str) -> Option<u32> {
+        None
+    }
 }
 
 #[cfg(not(feature = "wasm"))]
@@ -214,13 +219,11 @@ pub fn suggest(dictionary: &Dictionary, word: &str, limit: usize) -> Vec<Suggest
     // suggestion, and fold-equal twins count as the typed word.
     merged.retain(|c| !patterns::casecmp_eq(&c.word, typed));
     let typed_units: Vec<char> = typed.chars().collect();
-    let mut ordered: Vec<(usize, &Candidate)> =
-        merged.iter().enumerate().collect();
+    let mut ordered: Vec<(usize, &Candidate)> = merged.iter().enumerate().collect();
     ordered.sort_by(|&(ia, a), &(ib, b)| {
         let true_dist = |c: &Candidate| -> usize {
             let cu: Vec<char> = c.word.chars().collect();
-            edit_distance::damerau_with_threshold(&typed_units, &cu, 3)
-                .unwrap_or(9)
+            edit_distance::damerau_with_threshold(&typed_units, &cu, 3).unwrap_or(9)
         };
         // The gem's band key: true distance, the double-letter fix,
         // then the channel op class with verified morph inflections
@@ -240,8 +243,7 @@ pub fn suggest(dictionary: &Dictionary, word: &str, limit: usize) -> Vec<Suggest
         };
         key(a, ia).cmp(&key(b, ib))
     });
-    let merged: Vec<Candidate> =
-        ordered.into_iter().map(|(_, c)| c.clone()).collect();
+    let merged: Vec<Candidate> = ordered.into_iter().map(|(_, c)| c.clone()).collect();
     merged
         .into_iter()
         .take(limit)
@@ -347,8 +349,7 @@ fn edit_distance_strategy(
     // share distance-1 with the real correction and steal top-1 from
     // SymSpell.
     if word.chars().all(|c| c.is_alphabetic()) {
-        candidates
-            .retain(|(candidate_word, ..)| candidate_word.chars().all(|c| c.is_alphabetic()));
+        candidates.retain(|(candidate_word, ..)| candidate_word.chars().all(|c| c.is_alphabetic()));
     }
 
     // Case-variant dedup (the gem's `seen_words`): keep the
@@ -453,8 +454,10 @@ fn enhanced_score(original: &[char], suggestion: &[char], distance: usize) -> f6
     // Continuous log-scale frequency when the embedded rank map covers
     // the word (the gem's warm-provider regime); tiers remain the
     // frozen fallback.
-    let continuous = symspell::rank_of(&suggestion_word)
-        .map(|r| (300.0 - 45.0 * (r.max(1) as f64).log10()).clamp(0.0, 300.0));
+    let continuous = symspell::rank_of(&suggestion_word).map(|r| {
+        let scaled: f64 = 300.0 - 45.0 * (r.max(1) as f64).log10();
+        scaled.clamp(0.0, 300.0)
+    });
     score -= continuous.unwrap_or_else(|| frequency::bonus(&suggestion_word) as f64);
     score += keyboard_penalty(original, suggestion) as f64;
     score -= transposition_bonus(original, suggestion) as f64;
@@ -486,8 +489,7 @@ fn morph_sweep(
             continue;
         }
         let cand_chars: Vec<char> = cand.chars().collect();
-        let Some(dist) =
-            edit_distance::damerau_with_threshold(word_chars, &cand_chars, max_dist)
+        let Some(dist) = edit_distance::damerau_with_threshold(word_chars, &cand_chars, max_dist)
         else {
             continue;
         };
@@ -505,40 +507,52 @@ fn morph_sweep(
 fn morph_variants(w: &str) -> Vec<(String, bool)> {
     let mut v: Vec<(String, bool)> = Vec::new();
     let last = w.chars().last();
-    let add = |cand: String, strong: bool, v: &mut Vec<(String, bool)>| {
-        v.push((cand, strong))
-    };
+    let add = |cand: String, strong: bool, v: &mut Vec<(String, bool)>| v.push((cand, strong));
     if let Some(l) = last {
         add(format!("{w}s"), true, &mut v);
         add(format!("{w}es"), true, &mut v);
         if !matches!(l, 's' | 'x' | 'z') {
             add(format!("{w}{l}s"), true, &mut v);
         }
-        if w.ends_with('y') {
-            add(format!("{}ies", &w[..w.len() - 1]), true, &mut v);
+        if let Some(stem) = w.strip_suffix('y') {
+            add(format!("{stem}ies"), true, &mut v);
         }
-        if matches!(l, 'b' | 'c' | 'd' | 'f' | 'g' | 'h' | 'j' | 'k' | 'l' | 'm'
-            | 'n' | 'p' | 'r' | 't' | 'v' | 'w' | 'y')
-        {
+        if matches!(
+            l,
+            'b' | 'c'
+                | 'd'
+                | 'f'
+                | 'g'
+                | 'h'
+                | 'j'
+                | 'k'
+                | 'l'
+                | 'm'
+                | 'n'
+                | 'p'
+                | 'r'
+                | 't'
+                | 'v'
+                | 'w'
+                | 'y'
+        ) {
             add(format!("{w}{l}ed"), true, &mut v);
             add(format!("{w}{l}ing"), true, &mut v);
         }
-        if w.ends_with('e') {
-            add(format!("{}ing", &w[..w.len() - 1]), true, &mut v);
+        if let Some(stem) = w.strip_suffix('e') {
+            add(format!("{stem}ing"), true, &mut v);
         }
-        if w.ends_with("ng") {
-            add(format!("{}ing", &w[..w.len() - 1]), true, &mut v);
+        if let Some(stem) = w.strip_suffix("ng") {
+            add(format!("{stem}ing"), true, &mut v);
         }
-        if w.ends_with('s') {
-            let stem = &w[..w.len() - 1];
+        if let Some(stem) = w.strip_suffix('s') {
             add(stem.to_string(), true, &mut v);
-            if stem.ends_with('y') {
-                add(format!("{}ies", &stem[..stem.len() - 1]), true, &mut v);
+            if let Some(ys) = stem.strip_suffix('y') {
+                add(format!("{ys}ies"), true, &mut v);
             }
             add(format!("{stem}ing"), true, &mut v);
         }
-        if w.ends_with("ed") {
-            let stem = &w[..w.len() - 2];
+        if let Some(stem) = w.strip_suffix("ed") {
             add(stem.to_string(), true, &mut v);
             add(format!("{stem}e"), true, &mut v);
             let b: Vec<char> = stem.chars().collect();
@@ -546,8 +560,7 @@ fn morph_variants(w: &str) -> Vec<(String, bool)> {
                 add(b[..b.len() - 1].iter().collect(), true, &mut v);
             }
         }
-        if w.ends_with("ing") {
-            let stem = &w[..w.len() - 3];
+        if let Some(stem) = w.strip_suffix("ing") {
             add(stem.to_string(), true, &mut v);
             add(format!("{stem}e"), true, &mut v);
             let b: Vec<char> = stem.chars().collect();

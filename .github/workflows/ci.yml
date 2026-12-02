@@ -94,7 +94,10 @@ jobs:
           cache-on-failure: true
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.x"
+          # onnxruntime wheels lag new CPython releases (3.15 has no
+          # cp315 wheels yet — the install 404s); pin a version the
+          # wheels exist for.
+          python-version: "3.12"
       - name: Install onnxruntime and locate its libonnxruntime
         run: |
           pip install onnxruntime
