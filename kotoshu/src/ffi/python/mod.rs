@@ -204,7 +204,165 @@ pub fn register(module: &Bound<'_, PyModule>) -> PyResult<()> {
     )?;
     module.add_class::<PythonDictionary>()?;
     module.add_function(wrap_pyfunction!(available, module)?)?;
+    #[cfg(feature = "grammar")]
+    grammar_neural::register(module)?;
     Ok(())
+}
+
+// The neural grammar surface (feature `grammar`; the tagger also needs
+// `onnx`): the Python twin of `ffi::ruby`'s GrammarTagger/ZhSegmenter.
+//
+// ```python
+// tagger = kotoshu_native.GrammarTagger.load(model_dir)
+// tagger.detect(["They", "was", "late"])  # [{"index": 1, "label": "$AGREEMENT_WAS_WERE"}]
+// tagger.correct(["I", "has", "a", "dog"])
+//   # {"corrected": ["I", "have", "a", "dog"],
+//   #  "applied": [{"index": 1, "label": "$REPLACE_have",
+//   #               "confidence": 0.99, "keep_confidence": 0.0001}]}
+//
+// seg = kotoshu_native.ZhSegmenter.load(zh_dict_path)
+// seg.segment("今天天气很好。")  # ["今天天气", "很", "好", "。"]
+// ```
+#[cfg(feature = "grammar")]
+mod grammar_neural {
+    use std::path::PathBuf;
+
+    use pyo3::prelude::*;
+    use pyo3::types::{PyDict, PyType};
+
+    use super::KotoshuNativeError;
+    use crate::grammar::zh_segmenter::ZhSegmenter;
+
+    #[cfg(feature = "onnx")]
+    use crate::grammar::tagger::Tagger;
+
+    /// The loaded neural grammar tagger (grammar + onnx features).
+    #[cfg(feature = "onnx")]
+    #[pyclass(module = "kotoshu_native", name = "GrammarTagger")]
+    pub struct PythonGrammarTagger {
+        inner: Tagger,
+    }
+
+    #[cfg(feature = "onnx")]
+    #[pymethods]
+    impl PythonGrammarTagger {
+        #[new]
+        fn new() -> PyResult<Self> {
+            Err(KotoshuNativeError::new_err(
+                "GrammarTagger has no public constructor; use GrammarTagger.load(model_dir)",
+            ))
+        }
+
+        /// `GrammarTagger.load(model_dir)` — the packaging-job model
+        /// directory layout. The GIL is released for the load.
+        #[classmethod]
+        fn load(_cls: &Bound<'_, PyType>, py: Python<'_>, dir: String) -> PyResult<Self> {
+            let inner = py
+                .detach(|| Tagger::from_dir(PathBuf::from(&dir)))
+                .map_err(|error| {
+                    KotoshuNativeError::new_err(format!(
+                        "failed to load grammar tagger ({dir}): {error}"
+                    ))
+                })?;
+            Ok(Self { inner })
+        }
+
+        /// Argmax detections per word: [{index, label}] for non-$KEEP
+        /// words. The GIL is released for the engine call.
+        fn detect<'py>(&self, py: Python<'py>, words: Vec<String>) -> Vec<Bound<'py, PyDict>> {
+            let inner = &self.inner;
+            let findings: Vec<(usize, String)> = py.detach(move || {
+                let borrowed: Vec<&str> = words.iter().map(String::as_str).collect();
+                Tagger::detect(inner, &borrowed).unwrap_or_default()
+            });
+            findings
+                .into_iter()
+                .map(|(index, label)| {
+                    let row = PyDict::new(py);
+                    row.set_item("index", index).expect("fresh dict");
+                    row.set_item("label", label).expect("fresh dict");
+                    row
+                })
+                .collect()
+        }
+
+        /// The full GECToR decode: {corrected, applied}. The GIL is
+        /// released for the engine call.
+        fn correct<'py>(
+            &self,
+            py: Python<'py>,
+            words: Vec<String>,
+        ) -> PyResult<Bound<'py, PyDict>> {
+            let inner = &self.inner;
+            let correction = py
+                .detach(move || {
+                    let borrowed: Vec<&str> = words.iter().map(String::as_str).collect();
+                    Tagger::correct(inner, &borrowed, Default::default())
+                })
+                .map_err(|error| KotoshuNativeError::new_err(format!("decode failed: {error}")))?;
+            let applied: Vec<Bound<'py, PyDict>> = correction
+                .applied
+                .iter()
+                .map(|finding| {
+                    let row = PyDict::new(py);
+                    row.set_item("index", finding.index).expect("fresh dict");
+                    row.set_item("label", &finding.label).expect("fresh dict");
+                    row.set_item("confidence", finding.confidence)
+                        .expect("fresh dict");
+                    row.set_item("keep_confidence", finding.keep_confidence)
+                        .expect("fresh dict");
+                    row
+                })
+                .collect();
+            let out = PyDict::new(py);
+            out.set_item("corrected", correction.corrected)
+                .expect("fresh dict");
+            out.set_item("applied", applied).expect("fresh dict");
+            Ok(out)
+        }
+    }
+
+    /// The loaded zh segmenter (grammar feature).
+    #[pyclass(module = "kotoshu_native", name = "ZhSegmenter")]
+    pub struct PythonZhSegmenter {
+        inner: ZhSegmenter,
+    }
+
+    #[pymethods]
+    impl PythonZhSegmenter {
+        #[new]
+        fn new() -> PyResult<Self> {
+            Err(KotoshuNativeError::new_err(
+                "ZhSegmenter has no public constructor; use ZhSegmenter.load(dict_path)",
+            ))
+        }
+
+        /// `ZhSegmenter.load(dict_path)` — jieba dict.txt, POS-stripped.
+        /// The GIL is released for the load.
+        #[classmethod]
+        fn load(_cls: &Bound<'_, PyType>, py: Python<'_>, dict_path: String) -> PyResult<Self> {
+            let inner = py
+                .detach(|| ZhSegmenter::from_path(&dict_path))
+                .map_err(|error| {
+                    KotoshuNativeError::new_err(format!(
+                        "failed to load zh dict ({dict_path}): {error}"
+                    ))
+                })?;
+            Ok(Self { inner })
+        }
+
+        /// jieba DAG segmentation: Han segments + per-char punctuation.
+        fn segment(&self, py: Python<'_>, text: String) -> Vec<String> {
+            py.detach(|| self.inner.segment(&text))
+        }
+    }
+
+    pub fn register(module: &Bound<'_, PyModule>) -> PyResult<()> {
+        #[cfg(feature = "onnx")]
+        module.add_class::<PythonGrammarTagger>()?;
+        module.add_class::<PythonZhSegmenter>()?;
+        Ok(())
+    }
 }
 
 #[cfg(test)]

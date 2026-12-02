@@ -415,3 +415,47 @@ pub fn detect_language(model: &KotoshuLid, text: &str) -> JsValue {
         ("score", JsValue::from(detection.score)),
     ])
 }
+
+// The neural grammar surface riding the `grammar` feature (the wasm
+// member enables `kotoshu/grammar` for it): the zh segmenter. The
+// neural TAGGER deliberately has no wasm twin — a browser cannot host
+// onnxruntime, and the wasm policy is pure-Rust inference only; the
+// tagger lives on the ruby/python/native surfaces.
+#[cfg(feature = "grammar")]
+mod zh {
+    use js_sys::Array;
+    use wasm_bindgen::{JsError, prelude::*};
+
+    /// One loaded zh segmenter: the wasm twin of the `ruby` feature's
+    /// `Kotoshu::Native::ZhSegmenter` — same jieba DAG engine, same
+    /// token stream.
+    #[wasm_bindgen]
+    pub struct KotoshuZhSegmenter {
+        inner: crate::grammar::zh_segmenter::ZhSegmenter,
+    }
+
+    /// Load the zh segmenter from the TEXT CONTENTS of its jieba
+    /// `dict.txt` ("word freq" lines, POS-stripped — wasm has no
+    /// filesystem; the host fetches the file). Failures reject with
+    /// the Rust error message.
+    #[wasm_bindgen(js_name = "loadZhSegmenter")]
+    pub fn load_zh_segmenter(dict_text: &str) -> Result<KotoshuZhSegmenter, JsError> {
+        console_error_panic_hook::set_once();
+        crate::grammar::zh_segmenter::ZhSegmenter::from_bytes(dict_text.as_bytes())
+            .map(|inner| KotoshuZhSegmenter { inner })
+            .map_err(|error| JsError::new(&error.to_string()))
+    }
+
+    #[wasm_bindgen]
+    impl KotoshuZhSegmenter {
+        /// jieba DAG segmentation of `text`: Han word segments plus
+        /// per-character punctuation, whitespace dropped.
+        pub fn segment(&self, text: &str) -> Array {
+            self.inner
+                .segment(text)
+                .into_iter()
+                .map(JsValue::from)
+                .collect()
+        }
+    }
+}

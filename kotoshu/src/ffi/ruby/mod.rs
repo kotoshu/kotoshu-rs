@@ -208,6 +208,9 @@ pub fn init(ruby: &Ruby) -> Result<(), Error> {
     #[cfg(feature = "model")]
     typo::init(ruby)?;
 
+    #[cfg(feature = "grammar")]
+    grammar_neural::init(ruby)?;
+
     Ok(())
 }
 
@@ -576,5 +579,237 @@ pub mod typo {
         let (compose, tier) = (&engine.engine, &tier.inner);
         let len = without_gvl(ruby, move || compose.derived_index(tier).len())?;
         Ok(len)
+    }
+}
+
+// The neural grammar surface, exposed when the `grammar` (and for the
+// tagger, `onnx`) features ride along:
+//
+// ```ruby
+// tagger = Kotoshu::Native::GrammarTagger.load(model_dir)
+// tagger.detect(["They", "was", "late"])  # => [{ "index" => 1, "label" => "$AGREEMENT_WAS_WERE" }]
+// tagger.correct(["I", "has", "a", "dog"])
+//   # => { "corrected" => ["I", "have", "a", "dog"],
+//   #      "applied" => [{ "index" => 1, "label" => "$REPLACE_have",
+//   #                      "confidence" => 0.99, "keep_confidence" => 0.0001 }] }
+//
+// seg = Kotoshu::Native::ZhSegmenter.load(zh_dict_path)
+// seg.segment("今天天气很好。")  # => ["今天天气", "很", "好", "。"]
+// ```
+//
+// `correct` runs the full GECToR decode (rounds/thresholds/margin from
+// the artifact's serving.json calibration, gem defaults otherwise);
+// `detect` is the argmax residual pass the hybrid Checker consumes.
+#[cfg(feature = "grammar")]
+pub mod grammar_neural {
+
+    use std::path::Path;
+
+    use magnus::typed_data::Obj;
+    use magnus::value::Lazy;
+    use magnus::{
+        Class, DataType, DataTypeFunctions, Error, Module, Object, RArray, RClass, RHash, Ruby,
+        TypedData, method,
+    };
+
+    #[cfg(feature = "onnx")]
+    use crate::grammar::tagger::Tagger;
+    use crate::grammar::zh_segmenter::ZhSegmenter;
+
+    fn native_module(ruby: &Ruby) -> magnus::RModule {
+        static NATIVE: Lazy<magnus::RModule> = Lazy::new(|ruby| {
+            ruby.define_module("Kotoshu")
+                .expect("cannot define Kotoshu")
+                .define_module("Native")
+                .expect("cannot define Kotoshu::Native")
+        });
+        ruby.get_inner(&NATIVE)
+    }
+
+    fn error_class(ruby: &Ruby) -> magnus::ExceptionClass {
+        static ERROR: Lazy<magnus::ExceptionClass> = Lazy::new(|ruby| {
+            native_module(ruby)
+                .define_error("Error", ruby.exception_runtime_error())
+                .expect("cannot define Kotoshu::Native::Error")
+        });
+        ruby.get_inner(&ERROR)
+    }
+
+    /// The loaded neural grammar tagger (model dir layout: int8 ONNX,
+    /// labels.json, tokenizer files, optional serving.json).
+    #[cfg(feature = "onnx")]
+    pub struct RubyGrammarTagger {
+        inner: Tagger,
+    }
+
+    #[cfg(feature = "onnx")]
+    impl DataTypeFunctions for RubyGrammarTagger {}
+
+    #[cfg(feature = "onnx")]
+    unsafe impl TypedData for RubyGrammarTagger {
+        fn class(ruby: &Ruby) -> RClass {
+            static CLASS: Lazy<RClass> = Lazy::new(|ruby| {
+                let class = native_module(ruby)
+                    .define_class("GrammarTagger", ruby.class_object())
+                    .expect("cannot define Kotoshu::Native::GrammarTagger");
+                class.undef_default_alloc_func();
+                class
+            });
+            ruby.get_inner(&CLASS)
+        }
+
+        fn data_type() -> &'static DataType {
+            static DATA_TYPE: DataType =
+                DataType::builder::<RubyGrammarTagger>(c"Kotoshu/Native/GrammarTagger").build();
+            &DATA_TYPE
+        }
+    }
+
+    #[cfg(feature = "onnx")]
+    fn grammar_tagger_load(
+        ruby: &Ruby,
+        _class: RClass,
+        dir: String,
+    ) -> Result<Obj<RubyGrammarTagger>, Error> {
+        let inner = Tagger::from_dir(Path::new(&dir)).map_err(|error| {
+            Error::new(
+                error_class(ruby),
+                format!("failed to load grammar tagger ({dir}): {error}"),
+            )
+        })?;
+        Ok(ruby.obj_wrap(RubyGrammarTagger { inner }))
+    }
+
+    #[cfg(feature = "onnx")]
+    fn findings_array(ruby: &Ruby, findings: Vec<(usize, String)>) -> Result<RArray, Error> {
+        let array = ruby.ary_new_capa(findings.len());
+        for (index, label) in findings {
+            let hash = ruby.hash_new();
+            hash.aset("index", index)?;
+            hash.aset("label", label.as_str())?;
+            array.push(hash)?;
+        }
+        Ok(array)
+    }
+
+    #[cfg(feature = "onnx")]
+    fn grammar_tagger_detect(
+        ruby: &Ruby,
+        tagger: &RubyGrammarTagger,
+        words: Vec<String>,
+    ) -> Result<RArray, Error> {
+        let borrowed: Vec<&str> = words.iter().map(String::as_str).collect();
+        findings_array(ruby, tagger.inner.detect(&borrowed).unwrap_or_default())
+    }
+
+    #[cfg(feature = "onnx")]
+    fn grammar_tagger_correct(
+        ruby: &Ruby,
+        tagger: &RubyGrammarTagger,
+        words: Vec<String>,
+    ) -> Result<RHash, Error> {
+        let borrowed: Vec<&str> = words.iter().map(String::as_str).collect();
+        let correction = tagger
+            .inner
+            .correct(&borrowed, Default::default())
+            .map_err(|error| Error::new(error_class(ruby), error.to_string()))?;
+        let applied = ruby.ary_new_capa(correction.applied.len());
+        for finding in &correction.applied {
+            let hash = ruby.hash_new();
+            hash.aset("index", finding.index)?;
+            hash.aset("label", finding.label.as_str())?;
+            hash.aset("confidence", finding.confidence)?;
+            hash.aset("keep_confidence", finding.keep_confidence)?;
+            applied.push(hash)?;
+        }
+        let corrected = ruby.ary_new_capa(correction.corrected.len());
+        for word in &correction.corrected {
+            corrected.push(word.as_str())?;
+        }
+        let out = ruby.hash_new();
+        out.aset("corrected", corrected)?;
+        out.aset("applied", applied)?;
+        Ok(out)
+    }
+
+    /// The loaded zh segmenter (jieba dict.txt, POS-stripped).
+    pub struct RubyZhSegmenter {
+        inner: ZhSegmenter,
+    }
+
+    impl DataTypeFunctions for RubyZhSegmenter {}
+
+    unsafe impl TypedData for RubyZhSegmenter {
+        fn class(ruby: &Ruby) -> RClass {
+            static CLASS: Lazy<RClass> = Lazy::new(|ruby| {
+                let class = native_module(ruby)
+                    .define_class("ZhSegmenter", ruby.class_object())
+                    .expect("cannot define Kotoshu::Native::ZhSegmenter");
+                class.undef_default_alloc_func();
+                class
+            });
+            ruby.get_inner(&CLASS)
+        }
+
+        fn data_type() -> &'static DataType {
+            static DATA_TYPE: DataType =
+                DataType::builder::<RubyZhSegmenter>(c"Kotoshu/Native/ZhSegmenter").build();
+            &DATA_TYPE
+        }
+    }
+
+    fn zh_segmenter_load(
+        ruby: &Ruby,
+        _class: RClass,
+        dict_path: String,
+    ) -> Result<Obj<RubyZhSegmenter>, Error> {
+        let inner = ZhSegmenter::from_path(&dict_path).map_err(|error| {
+            Error::new(
+                error_class(ruby),
+                format!("failed to load zh dict ({dict_path}): {error}"),
+            )
+        })?;
+        Ok(ruby.obj_wrap(RubyZhSegmenter { inner }))
+    }
+
+    fn zh_segmenter_segment(
+        ruby: &Ruby,
+        seg: &RubyZhSegmenter,
+        text: String,
+    ) -> Result<RArray, Error> {
+        let tokens = seg.inner.segment(&text);
+        let array = ruby.ary_new_capa(tokens.len());
+        for token in tokens {
+            array.push(token.as_str())?;
+        }
+        Ok(array)
+    }
+
+    /// Define the grammar classes on `Kotoshu::Native` (idempotent).
+    pub fn init(ruby: &Ruby) -> Result<(), Error> {
+        #[cfg(feature = "onnx")]
+        {
+            let tagger_class = RubyGrammarTagger::class(ruby);
+            tagger_class.define_singleton_method("load", method!(grammar_tagger_load, 1))?;
+            tagger_class.define_method("detect", method!(grammar_tagger_detect, 1))?;
+            tagger_class.define_method("correct", method!(grammar_tagger_correct, 1))?;
+        }
+        let seg_class = RubyZhSegmenter::class(ruby);
+        seg_class.define_singleton_method("load", method!(zh_segmenter_load, 1))?;
+        seg_class.define_method("segment", method!(zh_segmenter_segment, 1))?;
+        Ok(())
+    }
+
+    #[cfg(test)]
+    mod tests {
+        use super::*;
+
+        #[test]
+        fn engine_types_cross_the_boundary() {
+            fn assert_send<T: Send>() {}
+            #[cfg(feature = "onnx")]
+            assert_send::<crate::grammar::tagger::Tagger>();
+            assert_send::<ZhSegmenter>();
+        }
     }
 }

@@ -34,8 +34,13 @@ crate-type = ["rlib"]
 [features]
 default = []
 # Grammar rules engine (TODO.grammar): YAML rules, rule-based tagger,
-# recursive sequence matcher — no model, no unsafe, plain std.
-grammar = ["dep:serde", "dep:serde_yaml", "dep:serde_json"]
+# recursive sequence matcher — no model, no unsafe, plain std. The
+# neural decoder twin (spm_bpe/byte_bpe/gector_decoder) rides the same
+# feature: serde_json for the piece/vocab/labels payloads,
+# unicode-normalization for the charsmap's NFC step, and
+# unicode-general-category for the GPT-2 pretokenizer's exact
+# \p{L}/\p{N} classes.
+grammar = ["dep:serde", "dep:serde_yaml", "dep:serde_json", "dep:unicode-normalization", "dep:unicode-general-category"]
 ruby = ["dep:magnus", "dep:rb-sys"]
 wasm = ["dep:wasm-bindgen", "dep:js-sys", "dep:console_error_panic_hook", "model"]
 python = ["dep:pyo3"]
@@ -60,6 +65,8 @@ ort = { version = "2.0.0-rc.13", default-features = false, features = ["load-dyn
 serde = { version = "1", features = ["derive"], optional = true }
 serde_json = { version = "1", optional = true }
 serde_yaml = { version = "0.9", optional = true }
+unicode-normalization = { version = "0.1", optional = true }
+unicode-general-category = { version = "0.6", optional = true }
 sha2 = { version = "0.10", optional = true }
 magnus = { version = "0.9", optional = true }
 # direct, only for rb_thread_call_without_gvl (the GVL release the
@@ -125,4 +132,11 @@ required-features = ["onnx", "resources"]
 [[test]]
 name = "grammar_conformance"
 path = "../tests/grammar_conformance.rs"
+required-features = ["grammar"]
+
+# Neural decoder conformance: tokenizers replay the HF-frozen
+# reference fixtures; the decode path runs over a scripted mock model.
+[[test]]
+name = "neural_conformance"
+path = "../tests/neural_conformance.rs"
 required-features = ["grammar"]
