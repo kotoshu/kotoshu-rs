@@ -144,11 +144,24 @@ fn real_model_registry_download_and_rerank() {
     );
 
     let context = Context::new("said ", "hlelo", " to the world");
+    // The slate confidence moves into the rerank; capture the lift
+    // baseline first.
+    let slate = suggestions
+        .iter()
+        .find(|s| s.word == "hello")
+        .expect("hello in the slate")
+        .confidence;
     let reranked = CosineReranker::new().rerank(&provider, &context, suggestions);
     assert_eq!(reranked[0].word, "hello");
     // min(slate confidence + boost, 1.0): strictly above the slate's
-    // 0.5, and the cap only engages when the boost carries it there.
-    assert!(reranked[0].confidence > 0.5);
+    // own confidence (the boost is strictly positive whenever the word
+    // embeds against in-vocabulary context), and the cap only engages
+    // when the boost carries it there.
+    assert!(
+        reranked[0].confidence > slate,
+        "rerank must lift the slate confidence: slate {slate}, reranked {}",
+        reranked[0].confidence
+    );
     assert!(reranked[0].confidence <= 1.0);
     eprintln!(
         "rerank: {} -> {:?}",
