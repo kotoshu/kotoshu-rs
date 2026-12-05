@@ -53,9 +53,22 @@ def check_equal(label, expected, actual):
 
 
 try:
-    import kotoshu_native
+    from kotoshu import kotoshu_native
 except ImportError as error:  # the wheel was not installed into this interpreter
-    sys.exit(f"python_wheel_smoke: kotoshu_native not importable: {error}")
+    sys.exit(f"python_wheel_smoke: kotoshu.kotoshu_native not importable: {error}")
+
+# --- Package surface: the Python API and the compat name ---------------------
+
+try:
+    import kotoshu  # noqa: E402  (the package around the extension)
+
+    check("kotoshu.native.available() is True", kotoshu.native.available() is True)
+    check("kotoshu.backend() resolves to native", kotoshu.backend() == "native")
+    import kotoshu_native as compat  # the retired top-level import name
+
+    check("top-level kotoshu_native shim re-exports Dictionary", hasattr(compat, "Dictionary"))
+except ImportError as error:
+    sys.exit(f"python_wheel_smoke: the kotoshu package is not importable: {error}")
 
 # --- Module surface ---------------------------------------------------------
 

@@ -36,18 +36,21 @@ the `ruby` and `wasm` features and the new `python` feature in
   (`word`/`distance`/`confidence`/`source`)); errors raise
   `KotoshuNativeError` carrying the Rust message. Engine calls run under
   `Python::detach` (pyo3 ≥ 0.26's rename of `allow_threads`) so the GIL
-  is released for loads and lookups. The `kotoshu-py` workspace
-  member (thin `#[pymodule]` cdylib re-export, its own opt-in `python`
-  feature) is the maturin wheel: distribution `kotoshu-native`, module
-  `kotoshu_native`, 0.1.0 LIVE on PyPI (owner-published). CI builds and
-  smoke-tests the wheel matrix — cp310–cp313 on linux x86_64/aarch64
-  (manylinux), macOS x86_64/arm64 and windows x64 — plus single cp310
-  wheels on the emulated cross-arch linux legs (i686 / armv7 / ppc64le /
-  s390x / riscv64, QEMU on the x86_64 runner; leptris-py#346 pattern) —
-  via
+  is released for loads and lookups. The `kotoshu-python` workspace
+  member (mixed maturin project: the `#[pymodule]` cdylib plus the Python
+  API, its own opt-in `python` feature with pyo3's abi3 floor) is the
+  PyPI package `kotoshu`: module `kotoshu.kotoshu_native` inside the
+  package, a top-level `kotoshu_native` compat shim, one abi3 wheel per
+  platform for every CPython from 3.10 (the retired `kotoshu-native`
+  wheel and the HTTP-only `kotoshu` 0.1.0 client are superseded). CI
+  builds the wheels — linux x86_64/aarch64 (manylinux), macOS
+  x86_64/arm64 and windows x64 — and smoke-tests each under CPython 3.10
+  and 3.13; the emulated cross-arch linux legs (i686 / armv7 / ppc64le /
+  s390x / riscv64, QEMU on the x86_64 runner; leptris-py#346 pattern)
+  build one wheel each — via
   `python-wheels.yml`, published keyless by `release-pypi.yml` behind the
-  `kotoshu-native-v*` tag; the procedure and the owner-side PyPI
-  trusted-publisher registration live in `kotoshu-py/RELEASING.md`,
+  `kotoshu-py-v*` tag; the procedure and the owner-side PyPI
+  trusted-publisher registration live in `kotoshu-python/RELEASING.md`,
   which also documents how the PyPI `kotoshu` package consumes the wheel.
   Conformance chain: `scripts/python_smoke.sh` +
   `scripts/python_smoke.py` (real fixtures, frozen `hlelo` row) in
@@ -172,8 +175,10 @@ kotoshu/            core crate (rlib): dict/{aff,dic,casing,encoding,lookup},
                     ffi/{shared,registry,c,ruby,wasm,python}
 kotoshu-wasm/       @kotoshu/wasm packaging member (thin cdylib over ffi/wasm,
                     own opt-in wasm feature — wasm-pack builds it)
-kotoshu-py/     kotoshu-native packaging member (maturin #[pymodule] shim over
-                    ffi/python, own opt-in python feature — provides kotoshu_native)
+kotoshu-python/ the PyPI kotoshu package (mixed maturin project: #[pymodule] shim over
+                    ffi/python + the Python API under python/, own opt-in python feature —
+                    provides kotoshu.kotoshu_native and the kotoshu_native compat shim)
+kotoshu-native-stub/ the retired kotoshu-native name: a one-off stub depending on kotoshu
 tests/              conformance-vector runner + golden JSONL pack (+ synced fixtures, gitignored),
                     rerank_integration.rs (#[ignore]; real model, network + dylib) + registry.json,
                     ruby_ext/ (reference gem-shim cdylib, workspace-excluded) + ruby_ffi_smoke.rb
@@ -183,9 +188,9 @@ wasm_build.sh (wasm-pack package build for @kotoshu/wasm),
 wasm_node_smoke.mjs (Node smoke test over real fixtures),
 python_smoke.sh + python_smoke.py (venv + maturin wheel + Python smoke)
 .github/workflows/  ci.yml, ruby-ffi.yml, wasm.yml, python-ffi.yml,
-                    python-wheels.yml (kotoshu-native wheel matrix),
+                    python-wheels.yml (kotoshu abi3 wheel matrix),
                     release-plz.yml, release-crate.yml, release-npm.yml,
-                    release-pypi.yml (keyless kotoshu-native publish)
+                    release-pypi.yml (keyless kotoshu publish; the kotoshu-native stub by dispatch)
 ```
 
 ## Typo retrieval (plan 131/136, crate 0.2.1)
@@ -270,12 +275,13 @@ dictionary.suggest("hlelo", 5)
 
 Same engine, same frozen conformance vectors, same suggestion-row shape as
 the Ruby gem, the C ABI and the WASM build; every failure raises
-`kotoshu_native.KotoshuNativeError` with the Rust message. The wheel
-(distribution `kotoshu-native`, module `kotoshu_native`) is 0.1.0 LIVE on
-PyPI; CI builds the cp310–cp313 matrix (linux x86_64/aarch64, macOS
-x86_64/arm64, windows x64) and publishes keyless behind the
-`kotoshu-native-v*` tag — see `kotoshu-py/RELEASING.md` for the
-procedure and the one-time owner-side trusted-publisher registration.
+`kotoshu_native.KotoshuNativeError` with the Rust message. The wheel is
+the PyPI package `kotoshu` (module `kotoshu.kotoshu_native`; the
+top-level `kotoshu_native` name is a compat shim), one abi3 wheel per
+platform for every CPython from 3.10 — linux x86_64/aarch64, macOS
+x86_64/arm64, windows x64 — published keyless behind the `kotoshu-py-v*`
+tag; see `kotoshu-python/RELEASING.md` for the procedure and the
+one-time owner-side trusted-publisher registration.
 Build and smoke locally with `scripts/python_smoke.sh` (venv + maturin +
 the frozen `hlelo` row).
 

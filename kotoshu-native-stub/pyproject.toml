@@ -1,0 +1,27 @@
+# The retired PyPI name. This package ships nothing: its only content is a
+# dependency on `kotoshu`, so `pip install kotoshu-native` carries existing
+# users onto the one package. Published once, keyless, through
+# .github/workflows/release-pypi.yml (workflow_dispatch, target
+# native-stub); the version is the owner's decision (above 0.1.1).
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kotoshu-native"
+# PLACEHOLDER — the owner sets the final stub version at release.
+version = "0.1.2"
+description = "Retired: the kotoshu engine ships in the kotoshu package (pip install kotoshu)"
+readme = "README.md"
+license = { text = "BSD-2-Clause" }
+authors = [{ name = "Ribose Inc.", email = "open.source@ribose.com" }]
+requires-python = ">=3.10"
+# Any kotoshu above the retired HTTP-only 0.1.0 carries the extension.
+dependencies = ["kotoshu>=0.1.1"]
+
+[project.urls]
+Homepage = "https://github.com/kotoshu/kotoshu-rs"
+Source = "https://github.com/kotoshu/kotoshu-rs"
+
+[tool.setuptools]
+packages = []

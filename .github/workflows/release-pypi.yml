@@ -2,25 +2,45 @@
 # and release-npm.yml). NO token secret anywhere — the workflow exchanges
 # a GitHub OIDC token for the upload.
 #
+# Two targets, one workflow file (PyPI publishers are registered per
+# workflow filename, so both projects authenticate through this file):
+#   kotoshu       the PyPI `kotoshu` package — the engine wheel (abi3) plus
+#                 the Python API, built by the full wheel matrix; published
+#                 on the kotoshu-py-v* tag or by dispatch (default target)
+#   native-stub   the retired `kotoshu-native` name — one final stub that
+#                 depends on kotoshu; dispatch only, after kotoshu is out
+#
 # OWNER REGISTRATION (one-time; the workflow file must exist on the
 # default branch first — merge before registering):
-#   https://pypi.org/manage/project/kotoshu-native/settings/publishing/
-#     PyPI project: kotoshu-native (already live at 0.1.0, so this is a
-#                   project-level publisher, not a pending one)
+#   https://pypi.org/manage/project/kotoshu/settings/publishing/
 #     Owner: kotoshu | Repository: kotoshu-rs
 #     Workflow filename: release-pypi.yml | Environment name: none (blank)
+#     (replace the publisher that still points at the retired
+#     kotoshu-python repository). The kotoshu-native publisher for this
+#     file is already registered and covers the stub.
 #
 # Tag convention (matches kotoshu-v* for crates and @kotoshu/wasm-v* for
-# npm): the distribution name plus -v, e.g. kotoshu-native-v0.2.0. The
-# version itself is set by the owner in kotoshu-python/pyproject.toml and
-# Cargo.toml (kept in sync) BEFORE tagging.
+# npm): the distribution name plus -py-v, e.g. kotoshu-py-v0.2.0 — the bare
+# kotoshu-v* prefix belongs to the crates.io release. The version itself is
+# set by the owner in kotoshu-python/pyproject.toml and Cargo.toml (kept in
+# sync) BEFORE tagging; the stub's version is set in
+# kotoshu-native-stub/pyproject.toml.
 
-name: Release PyPI (kotoshu-native)
+name: Release PyPI (kotoshu)
 
 on:
   workflow_dispatch:
+    inputs:
+      target:
+        description: "What to publish: the kotoshu package, or the one-off kotoshu-native stub"
+        required: true
+        default: kotoshu
+        type: choice
+        options:
+          - kotoshu
+          - native-stub
   push:
-    tags: ["kotoshu-native-v*"]
+    tags: ["kotoshu-py-v*"]
 
 permissions:
   contents: read
@@ -32,12 +52,14 @@ concurrency:
 
 jobs:
   build:
+    if: github.event_name == 'push' || inputs.target != 'native-stub'
     # The full wheel matrix + sdist, each wheel smoke-tested before its
     # artifact lands — exactly what CI validates (single source of truth).
     uses: ./.github/workflows/python-wheels.yml
 
   publish:
     needs: build
+    if: github.event_name == 'push' || inputs.target != 'native-stub'
     runs-on: ubuntu-latest
     steps:
       - name: Download the wheels
@@ -51,5 +73,26 @@ jobs:
       - name: Publish to PyPI (attestations on, keyless)
         uses: pypa/gh-action-pypi-publish@release/v1
         with:
+          print-hash: true
+          attestations: true
+
+  publish-native-stub:
+    if: github.event_name == 'workflow_dispatch' && inputs.target == 'native-stub'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build the stub (pure Python, no modules)
+        run: |
+          python -m pip install --upgrade build
+          python -m build --outdir dist kotoshu-native-stub
+      - name: Report what will be published
+        run: ls -lh dist
+      - name: Publish to PyPI (attestations on, keyless)
+        uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          packages-dir: dist
           print-hash: true
           attestations: true
