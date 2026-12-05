@@ -214,8 +214,11 @@ jobs:
             venv="$RUNNER_TEMP/venv-$py"
             echo "=== smoke: the abi3 wheel under python $py ==="
             uv venv --python "$py" "$venv"
-            uv pip install --python "$venv/bin/python" --no-index --find-links dist kotoshu
-            "$venv/bin/python" scripts/python_wheel_smoke.py
+            # a venv's interpreter lives at bin/python except on Windows
+            py_bin="$venv/bin/python"
+            [ -x "$venv/Scripts/python.exe" ] && py_bin="$venv/Scripts/python.exe"
+            uv pip install --python "$py_bin" --no-index --find-links dist kotoshu
+            "$py_bin" scripts/python_wheel_smoke.py
           done
       - uses: actions/upload-artifact@v4
         with:
