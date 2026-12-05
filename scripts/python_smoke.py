@@ -25,7 +25,7 @@ if not os.path.isdir(FIXTURES_DIR):
         "run scripts/sync_conformance.sh first (KOTOSHU_GEM_DIR=... if needed)"
     )
 
-import kotoshu_native
+from kotoshu import kotoshu_native  # the package's extension module
 
 failures = 0
 assertions = 0

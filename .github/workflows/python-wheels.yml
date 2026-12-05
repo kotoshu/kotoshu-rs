@@ -1,16 +1,17 @@
-# Python wheel matrix for the `kotoshu-native` wheel (plan 93).
+# Python wheel matrix for the PyPI `kotoshu` package (plan 93).
 #
-# One job per platform builds the maturin wheel for CPython 3.10-3.13:
+# The wheels are abi3 (pyo3/abi3-py310): one wheel per platform serves
+# every CPython from 3.10, so each job builds once and then SMOKE-TESTS the
+# same wheel under 3.10 and 3.13 — the abi3 claim is checked, not assumed.
 #   linux x86_64 + aarch64 — one job per arch inside the manylinux container
-#                            (all four interpreters in a single build;
-#                            aarch64 runs on GitHub's native arm64 runner,
+#                            (aarch64 runs on GitHub's native arm64 runner,
 #                            no cross toolchain)
 #   linux emulated         — i686 / armv7 / ppc64le / s390x / riscv64 via
 #                            QEMU on the x86_64 runner (the leptris-py#346
 #                            pattern): a single cp310 wheel per arch, each
 #                            smoke-tested inside the emulated container
-#   macOS x86_64 + arm64   — host builds, one wheel per interpreter
-#   windows x64            — host builds, one wheel per interpreter
+#   macOS x86_64 + arm64   — host builds, one wheel per platform
+#   windows x64            — host builds, one wheel
 # Every wheel is smoke-tested (pip install + scripts/python_wheel_smoke.py:
 # import, VERSION, real Dictionary.load/correct/suggest over a minimal
 # dictionary) before its artifact is uploaded. The deep conformance smoke
@@ -72,10 +73,10 @@ jobs:
             os: ubuntu-24.04-arm
     steps:
       - uses: actions/checkout@v4
-      - name: Build cp310-cp313 wheels in the manylinux container
+      - name: Build the abi3 wheel in the manylinux container
         uses: PyO3/maturin-action@v1
         with:
-          args: --release --out ../dist -i 3.10 3.11 3.12 3.13
+          args: --release --out ../dist -i 3.10
           manylinux: auto
           sccache: "true"
           working-directory: kotoshu-python
@@ -85,11 +86,11 @@ jobs:
       - name: Smoke every wheel (pip install + import + engine call)
         run: |
           set -euo pipefail
-          for py in 3.10 3.11 3.12 3.13; do
+          for py in 3.10 3.13; do
             venv="$RUNNER_TEMP/venv-$py"
-            echo "=== smoke: python $py ==="
+            echo "=== smoke: the abi3 wheel under python $py ==="
             uv venv --python "$py" "$venv"
-            uv pip install --python "$venv/bin/python" --no-index --find-links dist kotoshu-native
+            uv pip install --python "$venv/bin/python" --no-index --find-links dist kotoshu
             "$venv/bin/python" scripts/python_wheel_smoke.py
           done
       - uses: actions/upload-artifact@v4
@@ -140,9 +141,9 @@ jobs:
       # managed manylinux container under QEMU (the leptris-py#346
       # pattern): container selection, emulation, and the test venv
       # are all cibuildwheel's job — hand-rolled docker legs died on
-      # DNS and image-manifest mismatches. A single cp310 wheel per
-      # arch — the full 3.10-3.13 range stays on the native legs
-      # (emulation multiplies run time four-fold for little value).
+      # DNS and image-manifest mismatches. One cp310-abi3 wheel per arch
+      # (emulation multiplies run time for little value; the abi3 wheel
+      # covers the whole interpreter range anyway).
       - name: Set up QEMU
         uses: docker/setup-qemu-action@v3
         with:
@@ -152,7 +153,7 @@ jobs:
           # glibc's resolver ("Name or service not known" for every
           # lookup). Register QEMU only for genuinely foreign arches.
           platforms: arm, arm64, ppc64le, s390x, riscv64
-      - name: Build and smoke the cp310 wheel under emulation
+      - name: Build and smoke the abi3 wheel under emulation
         uses: pypa/cibuildwheel@v3.4.1
         with:
           package-dir: kotoshu-python
@@ -185,47 +186,17 @@ jobs:
       matrix:
         include:
           - os: macos-15-intel
-            python: "3.10"
-            artifact: macos-x86_64-py310
-          - os: macos-15-intel
-            python: "3.11"
-            artifact: macos-x86_64-py311
-          - os: macos-15-intel
-            python: "3.12"
-            artifact: macos-x86_64-py312
-          - os: macos-15-intel
-            python: "3.13"
-            artifact: macos-x86_64-py313
+            artifact: macos-x86_64
           - os: macos-15
-            python: "3.10"
-            artifact: macos-arm64-py310
-          - os: macos-15
-            python: "3.11"
-            artifact: macos-arm64-py311
-          - os: macos-15
-            python: "3.12"
-            artifact: macos-arm64-py312
-          - os: macos-15
-            python: "3.13"
-            artifact: macos-arm64-py313
+            artifact: macos-arm64
           - os: windows-latest
-            python: "3.10"
-            artifact: windows-x64-py310
-          - os: windows-latest
-            python: "3.11"
-            artifact: windows-x64-py311
-          - os: windows-latest
-            python: "3.12"
-            artifact: windows-x64-py312
-          - os: windows-latest
-            python: "3.13"
-            artifact: windows-x64-py313
+            artifact: windows-x64
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: ${{ matrix.python }}
-      - name: Build the wheel for CPython ${{ matrix.python }}
+          python-version: "3.12"
+      - name: Build the abi3 wheel
         uses: PyO3/maturin-action@v1
         with:
           args: --release --out ../dist
@@ -234,10 +205,18 @@ jobs:
       - name: Report wheel
         run: ls -lh dist
         shell: bash
-      - name: Smoke the wheel (pip install + import + engine call)
+      - uses: astral-sh/setup-uv@v5
+      - name: Smoke the same wheel under CPython 3.10, 3.12 and 3.13
+        shell: bash
         run: |
-          python -m pip install --no-index --find-links dist kotoshu-native
-          python scripts/python_wheel_smoke.py
+          set -euo pipefail
+          for py in 3.10 3.12 3.13; do
+            venv="$RUNNER_TEMP/venv-$py"
+            echo "=== smoke: the abi3 wheel under python $py ==="
+            uv venv --python "$py" "$venv"
+            uv pip install --python "$venv/bin/python" --no-index --find-links dist kotoshu
+            "$venv/bin/python" scripts/python_wheel_smoke.py
+          done
       - uses: actions/upload-artifact@v4
         with:
           name: wheels-${{ matrix.artifact }}

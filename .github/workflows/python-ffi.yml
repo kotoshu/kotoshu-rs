@@ -76,4 +76,4 @@ jobs:
       - name: Build the wheel and run the smoke test
         run: scripts/python_smoke.sh
       - name: Report wheel size
-        run: ls -lh target/wheels/kotoshu_native-*.whl
+        run: ls -lh target/wheels/kotoshu-*.whl

@@ -57,8 +57,13 @@ fi
 mkdir -p "$WHEELS_DIR"
 ( cd "$MEMBER" && "$VENV/bin/maturin" build --interpreter "$VENV_PY" --out "$WHEELS_DIR" )
 
-wheel="$(ls -1 "$WHEELS_DIR"/kotoshu_native-*.whl | tail -n 1)"
+wheel="$(ls -1 "$WHEELS_DIR"/kotoshu-*.whl | tail -n 1)"
 ls -lh "$wheel"
 "$VENV_PY" -m pip install --quiet --force-reinstall "$wheel"
 
 "$VENV_PY" "$ROOT/scripts/python_smoke.py"
+
+# The package's own tests (the native backend guard over a stand-in module;
+# the HTTP client tests skip without a kotoshu-server).
+"$VENV_PY" -m pip install --quiet pytest requests
+"$VENV_PY" -m pytest -q "$MEMBER/tests"

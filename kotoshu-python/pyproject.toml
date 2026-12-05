@@ -1,26 +1,24 @@
-# Build the kotoshu-native wheel with maturin; publishing is BLOCKED (see
-# RELEASING.md). The module this wheel provides is `kotoshu_native` —
-# destined to live inside the PyPI `kotoshu` package owned by the
-# kotoshu-python repository (which will depend on this distribution and
-# import the module behind a backend guard). That repo owns the
-# integration; this file only builds what it will consume.
+# The PyPI `kotoshu` package: the Rust engine (abi3 wheel) plus the Python
+# API, built with maturin as a mixed Rust/Python project. One package:
+#   pip install kotoshu        # the native engine (default backend)
+#   pip install kotoshu[http]  # + the kotoshu-server HTTP client
+# Publishing is keyless through .github/workflows/release-pypi.yml behind
+# the kotoshu-py-v* tag (see RELEASING.md).
 [build-system]
 requires = ["maturin>=1.5,<2.0"]
 build-backend = "maturin"
 
 [project]
-# PLACEHOLDER name and version, both owner decisions (plan 67 M5): nothing
-# has been published, and the PyPI token does not exist yet. The name is
-# the one the integration plan expects for the wheel the `kotoshu` package
-# will depend on.
-name = "kotoshu-native"
+# The version is the owner's decision for every release, kept in sync with
+# this directory's Cargo.toml (maturin reads this file). The distribution
+# name is `kotoshu`: the former `kotoshu-native` wheel is retired by a
+# final stub release that depends on this package.
+name = "kotoshu"
 version = "0.1.1"
-description = "Native kotoshu spell-check engine for Python: the kotoshu_native extension module"
+description = "Kotoshu spell-check engine for Python: the native Rust engine (abi3 wheel) and the kotoshu-server HTTP client"
+readme = "README.md"
 license = { text = "BSD-2-Clause" }
 authors = [{ name = "Ribose Inc.", email = "open.source@ribose.com" }]
-# Matches the existing PyPI `kotoshu` package's floor (kotoshu-python
-# repo); pyo3 0.29 itself supports older interpreters if the owner ever
-# widens this.
 requires-python = ">=3.10"
 classifiers = [
   "License :: OSI Approved :: BSD License",
@@ -29,11 +27,25 @@ classifiers = [
   "Topic :: Text Processing",
 ]
 
+[project.optional-dependencies]
+# The HTTP client (kotoshu.Client) needs requests; the native engine needs
+# nothing beyond this wheel.
+http = ["requests>=2.28"]
+
 [project.urls]
 Homepage = "https://github.com/kotoshu/kotoshu-rs"
 Source = "https://github.com/kotoshu/kotoshu-rs"
 
 [tool.maturin]
-# The member's opt-in python feature (which pulls the core's `python`
-# feature); default workspace builds stay pyo3-free.
+# The extension module is `kotoshu.kotoshu_native` (inside the package, next
+# to the Python API under python/); the top-level `kotoshu_native` shim in
+# python/ keeps the old import name working. Features: the member's opt-in
+# python feature (which pulls the core's `python` feature and pyo3's abi3
+# floor, so one wheel per platform serves every CPython >= 3.10); default
+# workspace builds stay pyo3-free.
+module-name = "kotoshu.kotoshu_native"
+python-source = "python"
+# The package plus the top-level compat module (maturin packages only the
+# module-name's package by default).
+python-packages = ["kotoshu", "kotoshu_native.py"]
 features = ["python"]
