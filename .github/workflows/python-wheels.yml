@@ -101,17 +101,17 @@ jobs:
 
   wheels-linux-emulated:
     name: wheels (manylinux emulated ${{ matrix.arch }})
-    runs-on: ubuntu-latest
-    # the i686 leg reports without failing the run: its containers
-    # cannot resolve DNS on GH runners no matter the resolver config
-    # (8 runs investigated — see the i686 allow-fail issue)
-    continue-on-error: ${{ matrix.allow_fail == true }}
+    # Pinned to ubuntu-24.04: on ubuntu-latest (Ubuntu 26.04) Docker
+    # 29.4.2's seccomp profile denies socketcall(2), the syscall 32-bit
+    # i386 glibc uses for every socket — so the i686 container cannot
+    # resolve DNS (actions/runner-images#14790). Docker 29.4.3 reverts
+    # the block; re-test the pin when the image catches up.
+    runs-on: ubuntu-24.04
     strategy:
       fail-fast: false
       matrix:
         include:
           - arch: i686
-            allow_fail: true
           - arch: armv7l
           - arch: ppc64le
           - arch: s390x
@@ -124,12 +124,9 @@ jobs:
       # {project}/python_wheel_smoke.py resolves.
       - name: Stage the wheel smoke inside the package dir
         run: cp scripts/python_wheel_smoke.py kotoshu-python/python_wheel_smoke.py
-      # Ground truth for the i686 DNS failure: riscv64 resolves fine
-      # through the tonistiigi qemu we install, while the i686 container
-      # fails on every resolver config — the runner image ships its OWN
-      # binfmt handlers, and an old preinstalled qemu-386 would hijack
-      # i686 execution with the broken-resolver emulation. Dump the
-      # binfmt table, kernel IA32 state, and a live lookup.
+      # Probe the i686 container's execution and DNS before the build:
+      # on ubuntu 26.04 + Docker 29.4.2 the i686 container cannot answer
+      # a lookup (socketcall denied); ubuntu-24.04 + Docker 28 answers.
       - name: Probe i686 execution + DNS
         run: |
           ls /proc/sys/fs/binfmt_misc/ || true
