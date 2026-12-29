@@ -73,9 +73,8 @@ the `ruby` and `wasm` features and the new `python` feature in
   `scripts/wasm_build.sh` (bundler default, `web` documented) and smoked
   by `scripts/wasm_node_smoke.mjs` (real fixtures, frozen `hlelo` row);
   CI runs the whole chain (`wasm.yml`).
-- `ruby` feature: magnus 0.8 (released crates.io; parsanol's git-rev
-  magnus/rb-sys patches are only needed for Ruby 4.0, and this matrix is
-  3.3/3.4 — the released line is verified by the smoke below). The core
+- `ruby` feature: magnus 0.9.5 (released crates.io; carries `rb_len_t`
+  for Ruby 4.1 — verified by the smoke below). The core
   stays an `rlib`; `ffi::ruby::init(&Ruby)` defines `Kotoshu::Native`
   (`VERSION`, `available?`, `Dictionary.load(aff, dic)` → instance with
   `correct?(word)` and `suggest(word, limit = 5)` returning hashes of the
@@ -228,7 +227,7 @@ core has zero third-party dependencies. Optional deps attach per phase:
 |------------|----------|---------|
 | `onnx`     | ort `load-dynamic` + serde/serde_json (P3) | embedding inference over the tier `.onnx` artifacts |
 | `resources`| serde/serde_json + sha2 (P3) | registry parse, sha256 verify, model cache |
-| `ruby`     | magnus 0.8 (P4) | `Kotoshu::Native` bindings inside the core; the gem's ext cdylib forwards to `ffi::ruby::init` |
+| `ruby`     | magnus 0.9.5 (P4) | `Kotoshu::Native` bindings inside the core; the gem's ext cdylib forwards to `ffi::ruby::init` |
 | `wasm`     | wasm-bindgen/js-sys/console_error_panic_hook (P4) | `KotoshuWasm` JS class in `ffi/wasm` (in-memory sources, conformance-row shape); the `kotoshu-wasm` member packages it as `@kotoshu/wasm` (0.1.0 and 0.2.0 live on npm, keyless with provenance) |
 | `python`   | pyo3 0.29 (P4) | `kotoshu_native` module in `ffi/python` (`Dictionary.load`/`correct`/`suggest`, conformance-row dicts, GIL released for engine calls); the `kotoshu-py` member builds the `kotoshu-native` maturin wheel (0.1.0 live on PyPI; wheel matrix in `python-wheels.yml`, keyless publish in `release-pypi.yml`) |
 | `parallel` | rayon (P2) | parallel batch checking |
