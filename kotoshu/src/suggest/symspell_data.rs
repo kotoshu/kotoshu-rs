@@ -1,5 +1,5 @@
 //! Embedded English frequency full_list for the SymSpell channel
-//! (TODO.sota/2 port). Generated from kotoshu/frequency-list-kelly
+//! (ported from the gem). Generated from kotoshu/frequency-list-kelly
 //! data/en.json (sha256 5bc61de50cf4e3e6..., 42585 entries) — the
 //! exact list the conformance vectors were exported against.
 //! Regenerate with scripts/gen_symspell_data.rb when the published

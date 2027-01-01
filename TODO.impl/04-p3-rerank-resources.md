@@ -2,7 +2,7 @@
 
 Phase P3 of [66-kotoshu-core.md] (gem repo): embedding reranking and
 resource handling. Includes the plan-68 B-items as named milestones (see
-[68-sota-adoption.md], gem repo, adopted 2026-09-02: "B1–B3 fold into
+[68-adoption.md], gem repo, adopted 2026-09-02: "B1–B3 fold into
 plan 66 P3").
 
 ## Goal
@@ -92,4 +92,4 @@ tier parsing of the resource registry (`kotoshu://models/{lang}/{tier}`).
 - Conformance: 1315 + 1315 still green through engine and C ABI
   (rerank is an opt-in post-step; the default pipeline is untouched).
 
-[68-sota-adoption.md]: https://github.com/kotoshu/kotoshu/blob/main/TODO.impl/68-sota-adoption.md
+[68-adoption.md]: https://github.com/kotoshu/kotoshu/blob/main/TODO.impl/68-adoption.md

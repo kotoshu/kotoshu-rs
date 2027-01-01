@@ -1,4 +1,4 @@
-//! SymSpell channel (TODO.sota/2 port): the gem's SymSpellStrategy —
+//! SymSpell channel (ported from the gem): the gem's SymSpellStrategy —
 //! the composite's primary when the language has a frequency full_list.
 //!
 //! A line-faithful port of `generate` + `precompute!`: the deletion
