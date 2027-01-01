@@ -33,6 +33,12 @@
 //!                                 // SymSpell channel out — wasm32 memory
 //!                                 // budget — so legacy rows)
 //!
+//! // Query correction (issue #528): the same result as the native
+//! // `kotoshu-query --format json` CLI, byte for byte.
+//! dictionary.correctQuery("hlelo wrld", "kotoshu\t10\n", 2, "en");
+//! // => { query, corrected, changed, language, edits: [...], alternatives }
+//! dictionary.correctQueryJson("hlelo wrld"); // => the canonical JSON string
+//!
 //! // Semantic reranking (plan 85): the tier artifact pair, fetched by
 //! // the host, passed as bytes.
 //! const model = loadModel(onnxBytes, vocabJsonBytes); // => KotoshuModel
@@ -207,6 +213,197 @@ impl KotoshuWasm {
             })
             .collect()
     }
+
+    /// Correct a search query word by word (the `kotoshu::query`
+    /// contract): returns a plain object with the same shape and key
+    /// order as `correctQueryJson` — `query`, `corrected`, `changed`,
+    /// `language`, `edits` (each with `token`, `replacement`, `start`,
+    /// `end`, `char_start`, `char_end`, `distance`, `confidence`,
+    /// `source`, `alternatives`) and `alternatives` (runner-up whole
+    /// queries, up to three). Offsets are UTF-8 byte offsets into the
+    /// original query (`char_start`/`char_end` are character offsets).
+    ///
+    /// `vocabulary_source` is the TEXT CONTENTS of a domain vocabulary
+    /// (`term` or `term<TAB>frequency` per line, `#` comments) — terms
+    /// are protected from correction and join the candidate slate.
+    /// `max_edits` defaults to 2; `language` is recorded in the result.
+    /// A malformed vocabulary rejects with the Rust message.
+    #[wasm_bindgen(js_name = "correctQuery")]
+    pub fn correct_query(
+        &self,
+        query: &str,
+        vocabulary_source: Option<String>,
+        max_edits: Option<usize>,
+        language: Option<String>,
+    ) -> Result<JsValue, JsError> {
+        let result = run_correct_query(
+            &self.dictionary,
+            query,
+            vocabulary_source.as_deref(),
+            max_edits,
+            language,
+        )?;
+        Ok(query_correction_value(&result))
+    }
+
+    /// The canonical JSON rendering of [`Self::correct_query`] — compact,
+    /// fixed key order, confidence rounded to six decimals. Byte-identical
+    /// to the CLI's `--format json` output for the same dictionary, query
+    /// and options (the parity test in `scripts/wasm_node_smoke.mjs`
+    /// checks it against the native rendering).
+    #[wasm_bindgen(js_name = "correctQueryJson")]
+    pub fn correct_query_json(
+        &self,
+        query: &str,
+        vocabulary_source: Option<String>,
+        max_edits: Option<usize>,
+        language: Option<String>,
+    ) -> Result<String, JsError> {
+        let result = run_correct_query(
+            &self.dictionary,
+            query,
+            vocabulary_source.as_deref(),
+            max_edits,
+            language,
+        )?;
+        Ok(result.to_json())
+    }
+}
+
+/// Build the JS value for a corrected token candidate (exact JSON
+/// rendering key order: `word`, `distance`, `confidence`, `source`).
+fn candidate_value(candidate: &crate::query::Candidate) -> JsValue {
+    let row = Object::new();
+    Reflect::set(
+        &row,
+        &JsValue::from("word"),
+        &JsValue::from(candidate.word.clone()),
+    )
+    .expect("Reflect::set on a fresh object");
+    Reflect::set(
+        &row,
+        &JsValue::from("distance"),
+        &JsValue::from(candidate.distance as u32),
+    )
+    .expect("Reflect::set on a fresh object");
+    Reflect::set(
+        &row,
+        &JsValue::from("confidence"),
+        &JsValue::from(candidate.confidence),
+    )
+    .expect("Reflect::set on a fresh object");
+    Reflect::set(
+        &row,
+        &JsValue::from("source"),
+        &JsValue::from(candidate.source.as_str()),
+    )
+    .expect("Reflect::set on a fresh object");
+    row.into()
+}
+
+/// Build the JS value for a correction edit (exact JSON rendering key
+/// order: `token`, `replacement`, `start`, `end`, `char_start`,
+/// `char_end`, `distance`, `confidence`, `source`, `alternatives`).
+fn edit_value(edit: &crate::query::TokenEdit) -> JsValue {
+    let row = Object::new();
+    let set_str = |key: &str, value: &str| {
+        Reflect::set(&row, &JsValue::from(key), &JsValue::from(value.to_owned()))
+            .expect("Reflect::set on a fresh object");
+    };
+    let set_num = |key: &str, value: usize| {
+        Reflect::set(&row, &JsValue::from(key), &JsValue::from(value as u32))
+            .expect("Reflect::set on a fresh object");
+    };
+    set_str("token", &edit.token);
+    set_str("replacement", &edit.replacement);
+    set_num("start", edit.start);
+    set_num("end", edit.end);
+    set_num("char_start", edit.char_start);
+    set_num("char_end", edit.char_end);
+    set_num("distance", edit.distance);
+    Reflect::set(
+        &row,
+        &JsValue::from("confidence"),
+        &JsValue::from(edit.confidence),
+    )
+    .expect("Reflect::set on a fresh object");
+    set_str("source", edit.source.as_str());
+    let alternatives = Array::new();
+    for candidate in &edit.alternatives {
+        alternatives.push(&candidate_value(candidate));
+    }
+    Reflect::set(&row, &JsValue::from("alternatives"), &alternatives)
+        .expect("Reflect::set on a fresh object");
+    row.into()
+}
+
+/// Build the JS value for a query correction (exact JSON rendering key
+/// order: `query`, `corrected`, `changed`, `language`, `edits`,
+/// `alternatives`).
+fn query_correction_value(result: &crate::query::QueryCorrection) -> JsValue {
+    let row = Object::new();
+    Reflect::set(
+        &row,
+        &JsValue::from("query"),
+        &JsValue::from(result.query.clone()),
+    )
+    .expect("Reflect::set on a fresh object");
+    Reflect::set(
+        &row,
+        &JsValue::from("corrected"),
+        &JsValue::from(result.corrected.clone()),
+    )
+    .expect("Reflect::set on a fresh object");
+    Reflect::set(
+        &row,
+        &JsValue::from("changed"),
+        &JsValue::from(result.changed),
+    )
+    .expect("Reflect::set on a fresh object");
+    let language = match &result.language {
+        Some(language) => JsValue::from(language.as_str()),
+        None => JsValue::NULL,
+    };
+    Reflect::set(&row, &JsValue::from("language"), &language)
+        .expect("Reflect::set on a fresh object");
+    let edits = Array::new();
+    for edit in &result.edits {
+        edits.push(&edit_value(edit));
+    }
+    Reflect::set(&row, &JsValue::from("edits"), &edits).expect("Reflect::set on a fresh object");
+    let alternatives = Array::new();
+    for alternative in &result.alternatives {
+        alternatives.push(&JsValue::from(alternative.as_str()));
+    }
+    Reflect::set(&row, &JsValue::from("alternatives"), &alternatives)
+        .expect("Reflect::set on a fresh object");
+    row.into()
+}
+
+/// The core call behind both wasm query-correction exports: parse the
+/// optional vocabulary text, run `kotoshu::query::correct_query`.
+fn run_correct_query(
+    dictionary: &Dictionary,
+    query: &str,
+    vocabulary_source: Option<&str>,
+    max_edits: Option<usize>,
+    language: Option<String>,
+) -> Result<crate::query::QueryCorrection, JsError> {
+    let vocabulary = match vocabulary_source {
+        Some(source) => Some(
+            crate::query::QueryVocabulary::parse(source)
+                .map_err(|error| JsError::new(&error.to_string()))?,
+        ),
+        None => None,
+    };
+    let options = crate::query::QueryOptions {
+        language: language.as_deref(),
+        vocabulary: vocabulary.as_ref(),
+        max_edits: max_edits.unwrap_or(crate::query::DEFAULT_MAX_EDITS),
+        max_alternatives: crate::query::DEFAULT_MAX_ALTERNATIVES,
+        provider: None,
+    };
+    Ok(crate::query::correct_query(dictionary, query, &options))
 }
 
 /// One loaded embedding tier: the wasm twin of the `onnx` feature's

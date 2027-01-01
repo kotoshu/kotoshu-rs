@@ -1,0 +1,81 @@
+{
+  "dictionary_words": 48262,
+  "label": "dictionary+semantic",
+  "max_edits": 2,
+  "provider": "semantic",
+  "queries": {
+    "latency_us": {
+      "cpu_mean": 22514.773,
+      "mean": 43145.477,
+      "p50": 38945.875,
+      "p95": 84355.333
+    },
+    "mrr": 0.953667,
+    "n": 250,
+    "offset_exact": 0.996,
+    "success_at_1": 0.936,
+    "success_at_1_nonword": 0.939759,
+    "typo_is_dictionary_word": 1
+  },
+  "sampling_pool": 35306,
+  "seed": 20270102,
+  "synthetic": {
+    "examples": [
+      {
+        "clean": "youthful",
+        "corrected": "youthful",
+        "op": "substitution",
+        "rank": 1,
+        "typo": "youthfil"
+      },
+      {
+        "clean": "nontaxable",
+        "corrected": "nontaxable",
+        "op": "substitution",
+        "rank": 1,
+        "typo": "bontaxable"
+      },
+      {
+        "clean": "droopy",
+        "corrected": "droopy",
+        "op": "transposition",
+        "rank": 1,
+        "typo": "rdoopy"
+      },
+      {
+        "clean": "enticing",
+        "corrected": "enticing",
+        "op": "deletion",
+        "rank": 1,
+        "typo": "enticng"
+      },
+      {
+        "clean": "gospel",
+        "corrected": "gospel",
+        "op": "insertion",
+        "rank": 1,
+        "typo": "gospepl"
+      }
+    ],
+    "latency_us": {
+      "cpu_mean": 21596.424,
+      "mean": 31781.789,
+      "p50": 24655.916,
+      "p95": 87575.791
+    },
+    "mrr": 0.929333,
+    "mrr_nonword": 0.949268,
+    "n": 1000,
+    "ops": {
+      "deletion": 146,
+      "doubling": 100,
+      "insertion": 153,
+      "substitution": 452,
+      "transposition": 149
+    },
+    "success_at_1": 0.897,
+    "success_at_1_nonword": 0.916241,
+    "typo_is_dictionary_word": 21
+  },
+  "vocabulary_terms": 0
+}

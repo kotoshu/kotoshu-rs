@@ -1,0 +1,99 @@
+{
+  "dictionary_words": 48262,
+  "label": "dictionary+typo_hybrid",
+  "max_edits": 2,
+  "pairs": {
+    "correction_in_dictionary": 1592,
+    "latency_us": {
+      "cpu_mean": 17586.457,
+      "mean": 28262.848,
+      "p50": 20619.041,
+      "p95": 93582.791
+    },
+    "mrr_all": 0.525917,
+    "mrr_flagged": 0.638248,
+    "n": 2000,
+    "path": "en.github-typo.json",
+    "source": "GitHub Typo Corpus (mhagiwara/github-typo-corpus, MIT) via word-level alignment; MIT licensed",
+    "success_at_1_all": 0.492,
+    "success_at_1_flagged": 0.597087,
+    "typo_flagged": 1648,
+    "typo_flagged_rate": 0.824
+  },
+  "provider": "typo_hybrid",
+  "queries": {
+    "latency_us": {
+      "cpu_mean": 19574.067,
+      "mean": 28231.621,
+      "p50": 21607.5,
+      "p95": 59547.292
+    },
+    "mrr": 0.952,
+    "n": 250,
+    "offset_exact": 0.996,
+    "success_at_1": 0.932,
+    "success_at_1_nonword": 0.935743,
+    "typo_is_dictionary_word": 1
+  },
+  "sampling_pool": 35306,
+  "seed": 20270102,
+  "synthetic": {
+    "examples": [
+      {
+        "clean": "youthful",
+        "corrected": "youthful",
+        "op": "substitution",
+        "rank": 1,
+        "typo": "youthfil"
+      },
+      {
+        "clean": "nontaxable",
+        "corrected": "nontaxable",
+        "op": "substitution",
+        "rank": 1,
+        "typo": "bontaxable"
+      },
+      {
+        "clean": "droopy",
+        "corrected": "droopy",
+        "op": "transposition",
+        "rank": 1,
+        "typo": "rdoopy"
+      },
+      {
+        "clean": "enticing",
+        "corrected": "enticing",
+        "op": "deletion",
+        "rank": 1,
+        "typo": "enticng"
+      },
+      {
+        "clean": "gospel",
+        "corrected": "gospel",
+        "op": "insertion",
+        "rank": 1,
+        "typo": "gospepl"
+      }
+    ],
+    "latency_us": {
+      "cpu_mean": 19507.093,
+      "mean": 33183.794,
+      "p50": 24188.583,
+      "p95": 90067.292
+    },
+    "mrr": 0.930333,
+    "mrr_nonword": 0.950289,
+    "n": 1000,
+    "ops": {
+      "deletion": 146,
+      "doubling": 100,
+      "insertion": 153,
+      "substitution": 452,
+      "transposition": 149
+    },
+    "success_at_1": 0.899,
+    "success_at_1_nonword": 0.918284,
+    "typo_is_dictionary_word": 21
+  },
+  "vocabulary_terms": 0
+}

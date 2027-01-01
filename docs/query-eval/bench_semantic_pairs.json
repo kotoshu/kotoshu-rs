@@ -1,0 +1,27 @@
+{
+  "dictionary_words": 48262,
+  "label": "dictionary+semantic",
+  "max_edits": 2,
+  "pairs": {
+    "correction_in_dictionary": 1592,
+    "latency_us": {
+      "cpu_mean": 16582.09,
+      "mean": 16697.14,
+      "p50": 18914.666,
+      "p95": 29631.333
+    },
+    "mrr_all": 0.525333,
+    "mrr_flagged": 0.63754,
+    "n": 2000,
+    "path": "en.github-typo.json",
+    "source": "GitHub Typo Corpus (mhagiwara/github-typo-corpus, MIT) via word-level alignment; MIT licensed",
+    "success_at_1_all": 0.491,
+    "success_at_1_flagged": 0.595874,
+    "typo_flagged": 1648,
+    "typo_flagged_rate": 0.824
+  },
+  "provider": "semantic",
+  "sampling_pool": 35306,
+  "seed": 20270102,
+  "vocabulary_terms": 0
+}
