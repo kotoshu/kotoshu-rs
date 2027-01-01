@@ -119,6 +119,53 @@ try {
     dictionary.suggest("hlelo").length,
   );
 
+  // --- Query correction (issue #528) --------------------------------------
+  // Native and wasm agree byte for byte: the expected JSON strings below
+  // are `kotoshu::query::QueryCorrection::to_json` for the same fixture
+  // dictionary and options (also asserted natively by tests/query_cli.rs).
+  assert("correctQuery is exposed", typeof dictionary.correctQuery === "function");
+  assert("correctQueryJson is exposed", typeof dictionary.correctQueryJson === "function");
+  const expectedQueryJson = `{"query":"hlelo wrld","corrected":"hello world","changed":true,"language":"en","edits":[{"token":"hlelo","replacement":"hello","start":0,"end":5,"char_start":0,"char_end":5,"distance":1,"confidence":1,"source":"dictionary","alternatives":[{"word":"helo","distance":1,"confidence":0.909091,"source":"dictionary"},{"word":"help","distance":2,"confidence":0.333333,"source":"dictionary"}]},{"token":"wrld","replacement":"world","start":6,"end":10,"char_start":6,"char_end":10,"distance":1,"confidence":1,"source":"dictionary","alternatives":[{"word":"held","distance":2,"confidence":0,"source":"dictionary"}]}],"alternatives":["helo world","help world","hello held"]}`;
+  assertEqual(
+    "correctQueryJson('hlelo wrld') — native/wasm parity",
+    expectedQueryJson,
+    dictionary.correctQueryJson("hlelo wrld", undefined, 2, "en"),
+  );
+  const queryObject = dictionary.correctQuery("hlelo wrld", undefined, 2, "en");
+  assertEqual(
+    "correctQuery object stringifies to the native JSON byte for byte",
+    expectedQueryJson,
+    JSON.stringify(queryObject),
+  );
+  assertEqual("correctQuery corrects to 'hello world'", "hello world", queryObject.corrected);
+  assertEqual("correctQuery reports two token edits", 2, queryObject.edits.length);
+  assertEqual("edit byte offsets refer to the original query", 6, queryObject.edits[1].start);
+  assertEqual("edit end offset is exclusive", 10, queryObject.edits[1].end);
+  assertEqual("edit char offsets match the ASCII span", 6, queryObject.edits[1].char_start);
+  assert(
+    "alternatives holds up to three whole-query runner-ups",
+    Array.isArray(queryObject.alternatives) &&
+      queryObject.alternatives.length <= 3 &&
+      queryObject.alternatives.every((value) => typeof value === "string"),
+  );
+  const defaulted = dictionary.correctQuery("hlelo");
+  assertEqual("correctQuery defaults max_edits to 2 and language to null", "hello", defaulted.corrected);
+  assertEqual("correctQuery records an absent language as null", null, defaulted.language);
+
+  const expectedVocabJson = `{"query":"kotoshu hlelo","corrected":"kotoshu hello","changed":true,"language":"en","edits":[{"token":"hlelo","replacement":"hello","start":8,"end":13,"char_start":8,"char_end":13,"distance":1,"confidence":1,"source":"dictionary","alternatives":[{"word":"helo","distance":1,"confidence":0.909091,"source":"dictionary"},{"word":"help","distance":2,"confidence":0.333333,"source":"dictionary"}]}],"alternatives":["kotoshu helo","kotoshu help"]}`;
+  assertEqual(
+    "correctQuery with a vocabulary text protects the term",
+    expectedVocabJson,
+    dictionary.correctQueryJson("kotoshu hlelo", "kotoshu\t10\n", 2, "en"),
+  );
+  let vocabThrew = null;
+  try {
+    dictionary.correctQuery("hlelo", "bad\tnot-a-number\n");
+  } catch (error) {
+    vocabThrew = error;
+  }
+  assert("a malformed vocabulary rejects with an Error", vocabThrew instanceof Error);
+
   // --- Error surface ------------------------------------------------------
   let threw = null;
   try {

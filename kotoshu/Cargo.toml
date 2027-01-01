@@ -87,6 +87,19 @@ pyo3 = { version = "0.29", optional = true }
 serde = { version = "1", features = ["derive"] }
 serde_json = { version = "1", features = ["float_roundtrip"] }
 
+# Query correction CLI (issue #528): `kotoshu-query`, a thin binary over
+# `kotoshu::query`. The default build needs no third-party dependencies
+# (dictionary sweep + domain vocabulary); `--features model` adds the
+# typo-hybrid and semantic-tier provider flags.
+[[bin]]
+name = "kotoshu-query"
+path = "src/bin/kotoshu-query.rs"
+
+# Issue #528: CLI integration tests (the `kotoshu-query` binary).
+[[test]]
+name = "query_cli"
+path = "../tests/query_cli.rs"
+
 # Plan 102: LID parity vs the gem on the frozen corpus fixture.
 [[test]]
 name = "lid_parity"

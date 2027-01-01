@@ -14,6 +14,7 @@ pub mod grammar;
 pub mod lid;
 #[cfg(feature = "model")]
 pub mod pack;
+pub mod query;
 pub mod rerank;
 #[cfg(feature = "resources")]
 pub mod resource;

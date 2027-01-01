@@ -1,0 +1,115 @@
+{
+  "dictionary_words": 48262,
+  "domain": {
+    "latency_us": {
+      "cpu_mean": 17744.441,
+      "mean": 39174.88,
+      "p50": 23907.0,
+      "p95": 116114.791
+    },
+    "mrr": 0.824583,
+    "mrr_without_vocabulary": 0.16,
+    "n": 200,
+    "protected_unchanged": 1.0,
+    "protected_unchanged_without_vocabulary": 0.5,
+    "success_at_1": 0.76,
+    "success_at_1_without_vocabulary": 0.14,
+    "terms_checked_for_protection": 28
+  },
+  "label": "dictionary+vocabulary",
+  "max_edits": 2,
+  "pairs": {
+    "correction_in_dictionary": 1592,
+    "latency_us": {
+      "cpu_mean": 17399.414,
+      "mean": 43217.105,
+      "p50": 24417.167,
+      "p95": 140013.542
+    },
+    "mrr_all": 0.524792,
+    "mrr_flagged": 0.636883,
+    "n": 2000,
+    "path": "en.github-typo.json",
+    "source": "GitHub Typo Corpus (mhagiwara/github-typo-corpus, MIT) via word-level alignment; MIT licensed",
+    "success_at_1_all": 0.4915,
+    "success_at_1_flagged": 0.596481,
+    "typo_flagged": 1648,
+    "typo_flagged_rate": 0.824
+  },
+  "provider": "none",
+  "queries": {
+    "latency_us": {
+      "cpu_mean": 18998.319,
+      "mean": 41314.985,
+      "p50": 22950.292,
+      "p95": 133885.416
+    },
+    "mrr": 0.952,
+    "n": 250,
+    "offset_exact": 0.996,
+    "success_at_1": 0.932,
+    "success_at_1_nonword": 0.935743,
+    "typo_is_dictionary_word": 1
+  },
+  "sampling_pool": 35306,
+  "seed": 20270102,
+  "synthetic": {
+    "examples": [
+      {
+        "clean": "youthful",
+        "corrected": "youthful",
+        "op": "substitution",
+        "rank": 1,
+        "typo": "youthfil"
+      },
+      {
+        "clean": "nontaxable",
+        "corrected": "nontaxable",
+        "op": "substitution",
+        "rank": 1,
+        "typo": "bontaxable"
+      },
+      {
+        "clean": "droopy",
+        "corrected": "droopy",
+        "op": "transposition",
+        "rank": 1,
+        "typo": "rdoopy"
+      },
+      {
+        "clean": "enticing",
+        "corrected": "enticing",
+        "op": "deletion",
+        "rank": 1,
+        "typo": "enticng"
+      },
+      {
+        "clean": "gospel",
+        "corrected": "gospel",
+        "op": "insertion",
+        "rank": 1,
+        "typo": "gospepl"
+      }
+    ],
+    "latency_us": {
+      "cpu_mean": 18732.009,
+      "mean": 42501.79,
+      "p50": 24638.834,
+      "p95": 125013.667
+    },
+    "mrr": 0.930333,
+    "mrr_nonword": 0.950289,
+    "n": 1000,
+    "ops": {
+      "deletion": 146,
+      "doubling": 100,
+      "insertion": 153,
+      "substitution": 452,
+      "transposition": 149
+    },
+    "success_at_1": 0.899,
+    "success_at_1_nonword": 0.918284,
+    "typo_is_dictionary_word": 21
+  },
+  "vocabulary_terms": 28
+}

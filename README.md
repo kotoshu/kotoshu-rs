@@ -171,7 +171,9 @@ All 2630 conformance vectors remain green (1315 `correct` + 1315
 kotoshu/            core crate (rlib): dict/{aff,dic,casing,encoding,lookup},
                     suggest/{edit_distance,phonetic,keyboard,ngram,frequency,rank,...},
                     rerank/{dequant,oov,onnx}, resource/,
+                    query.rs (query correction) + bin/kotoshu-query.rs (CLI),
                     ffi/{shared,registry,c,ruby,wasm,python}
+docs/query-correction.md  query-correction contract, method and measured table
 kotoshu-wasm/       @kotoshu/wasm packaging member (thin cdylib over ffi/wasm,
                     own opt-in wasm feature — wasm-pack builds it)
 kotoshu-python/ the PyPI kotoshu package (mixed maturin project: #[pymodule] shim over
@@ -217,6 +219,33 @@ let engine = TypoEngine::from_matrix(model, &tier, &matrix_bytes)?; // ~0.5 s, s
 (the `matrix_export` example is the exporter the model registry's bulk
 builder drives). The Ruby binding exposes the same arm as
 `Kotoshu::Native::TypoEngine.matrix(model, tier, path)`.
+
+## Query correction (issue #528)
+
+The `query` module is the search-query corrector: `correct_query(&dictionary,
+query, &QueryOptions::default())` splits the query into letter-initial word
+tokens, leaves dictionary-accepted and domain-vocabulary-protected tokens
+untouched, and replaces an unrecognised token with the best candidate from
+the dictionary sweep, a plain-text domain vocabulary and an optional provider
+(the typo hybrid or the semantic tier). It returns the corrected query,
+per-edit byte and character offsets, confidence and up to three whole-query
+runner-up alternatives; `QueryCorrection::to_json` is the canonical compact
+rendering (byte-identical between the native and wasm builds).
+
+The CLI is the `kotoshu-query` binary — the default build has no third-party
+dependencies, and `--features model` adds the typo-hybrid and semantic
+provider flags:
+
+```bash
+cargo run --bin kotoshu-query -- --aff en.aff --dic en.dic "teh wrld"
+cargo run --bin kotoshu-query -- --aff en.aff --dic en.dic --format json "teh wrld"
+cargo run --bin kotoshu-query -- --aff en.aff --dic en.dic --vocabulary domain.txt "kotosuh"
+```
+
+The wasm class gains `correctQuery(query, vocabularyText?, maxEdits?,
+language?)` and `correctQueryJson(...)`. The contract, vocabulary file
+format, provider wiring, evaluation method and measured table are in
+[`docs/query-correction.md`](docs/query-correction.md).
 
 ## Features
 

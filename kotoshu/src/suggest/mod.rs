@@ -15,7 +15,7 @@
 //! or capitalization variants — surface alongside raw stems. Behavioral
 //! reference: `lib/kotoshu/suggestions/` in the gem.
 
-mod edit_distance;
+pub(crate) mod edit_distance;
 mod frequency;
 mod keyboard;
 mod macos_qsort;
@@ -178,7 +178,9 @@ pub fn suggest(dictionary: &Dictionary, word: &str, limit: usize) -> Vec<Suggest
     };
 
     let mut pool: Vec<Candidate> = Vec::new();
-    pool.extend(edit_distance_strategy(dictionary, word, words, sweep));
+    pool.extend(edit_distance_strategy(
+        dictionary, word, words, sweep, ranked,
+    ));
     pool.extend(phonetic_strategy(word, words, sweep));
     pool.extend(keyboard_proximity_strategy(word, &index));
     pool.extend(ngram_strategy(word, words, sweep));
@@ -256,6 +258,47 @@ pub fn suggest(dictionary: &Dictionary, word: &str, limit: usize) -> Vec<Suggest
         .collect()
 }
 
+/// The query-correction slate: the same four-strategy pool as
+/// [`suggest`] (edit distance, phonetic, keyboard proximity, n-gram)
+/// ranked through [`rank::suggestion_set`] — the path `suggest` takes
+/// when no frequency full list is present.
+///
+/// `crate::query` uses this slate instead of [`Dictionary::suggest`]
+/// because the wasm payload compiles the SymSpell channel out (memory
+/// ceiling) and the native ranked composite embeds a 42k-word rank map;
+/// pinning the query path to the tier-only frequency bonus keeps the
+/// native and wasm query results byte-identical. The frequency tiers
+/// (top-50 / top-200 / top-1000) are embedded in both builds.
+pub(crate) fn query_slate(dictionary: &Dictionary, word: &str, limit: usize) -> Vec<Suggestion> {
+    let stripped: String = word.chars().filter(|c| !is_vowelless_mark(*c)).collect();
+    let word = stripped.as_str();
+    if word.is_empty() || dictionary.correct(word) {
+        return Vec::new();
+    }
+
+    let words = dictionary.words();
+    let sweep = dictionary.sweep_index();
+    let index = WordIndex::build(words);
+
+    let mut pool: Vec<Candidate> = Vec::new();
+    pool.extend(edit_distance_strategy(
+        dictionary, word, words, sweep, false,
+    ));
+    pool.extend(phonetic_strategy(word, words, sweep));
+    pool.extend(keyboard_proximity_strategy(word, &index));
+    pool.extend(ngram_strategy(word, words, sweep));
+
+    rank::suggestion_set(pool, limit)
+        .into_iter()
+        .map(|candidate| Suggestion {
+            word: candidate.word,
+            distance: candidate.distance,
+            confidence: candidate.confidence,
+            source: candidate.source,
+        })
+        .collect()
+}
+
 // ---------------------------------------------------------------------------
 // EditDistanceStrategy
 // ---------------------------------------------------------------------------
@@ -265,6 +308,7 @@ fn edit_distance_strategy(
     word: &str,
     words: &[String],
     sweep: &SweepIndex,
+    continuous: bool,
 ) -> Vec<Candidate> {
     let word_chars: Vec<char> = word.chars().collect();
     let target_length = word_chars.len();
@@ -291,7 +335,7 @@ fn edit_distance_strategy(
         if distance == 0 {
             continue;
         }
-        let score = enhanced_score(&word_chars, &dict_chars, distance);
+        let score = enhanced_score(&word_chars, &dict_chars, distance, continuous);
         candidates.push((dict_word.clone(), distance, score, false));
     }
 
@@ -305,7 +349,7 @@ fn edit_distance_strategy(
     // variants like "Teh" → "The") can never be suggested.
     for (candidate_word, distance) in edit_sweep(dictionary, word, &word_chars) {
         let candidate_chars: Vec<char> = candidate_word.chars().collect();
-        let score = enhanced_score(&word_chars, &candidate_chars, distance);
+        let score = enhanced_score(&word_chars, &candidate_chars, distance, continuous);
         candidates.push((candidate_word, distance, score, false));
     }
 
@@ -320,7 +364,7 @@ fn edit_distance_strategy(
         morph_sweep(dictionary, word, &word_chars, EDIT_MAX_DISTANCE)
     {
         let candidate_chars: Vec<char> = candidate_word.chars().collect();
-        let score = enhanced_score(&word_chars, &candidate_chars, distance);
+        let score = enhanced_score(&word_chars, &candidate_chars, distance, continuous);
         // The gem tracks morph membership by WORD (`morph_words <<
         // candidate.downcase if strong`), not by candidate instance —
         // the emitted Suggestion recomputes `morph:` from that set, so
@@ -448,16 +492,27 @@ fn edit_sweep(dictionary: &Dictionary, word: &str, word_chars: &[char]) -> Vec<(
 }
 
 /// `EditDistanceStrategy#calculate_enhanced_score` — lower is better.
-fn enhanced_score(original: &[char], suggestion: &[char], distance: usize) -> f64 {
+fn enhanced_score(
+    original: &[char],
+    suggestion: &[char],
+    distance: usize,
+    continuous: bool,
+) -> f64 {
     let mut score = distance as f64 * 1000.0;
     let suggestion_word: String = suggestion.iter().collect();
-    // Continuous log-scale frequency when the embedded rank map covers
-    // the word (the gem's warm-provider regime); tiers remain the
-    // frozen fallback.
-    let continuous = symspell::rank_of(&suggestion_word).map(|r| {
-        let scaled: f64 = 300.0 - 45.0 * (r.max(1) as f64).log10();
-        scaled.clamp(0.0, 300.0)
-    });
+    // Continuous log-scale frequency when the caller enables it and the
+    // embedded rank map covers the word (the gem's warm-provider
+    // regime); tiers remain the frozen fallback. The query corrector
+    // passes `false` so its slate is identical in native and wasm
+    // builds (wasm compiles the rank map out).
+    let continuous = if continuous {
+        symspell::rank_of(&suggestion_word).map(|r| {
+            let scaled: f64 = 300.0 - 45.0 * (r.max(1) as f64).log10();
+            scaled.clamp(0.0, 300.0)
+        })
+    } else {
+        None
+    };
     score -= continuous.unwrap_or_else(|| frequency::bonus(&suggestion_word) as f64);
     score += keyboard_penalty(original, suggestion) as f64;
     score -= transposition_bonus(original, suggestion) as f64;
