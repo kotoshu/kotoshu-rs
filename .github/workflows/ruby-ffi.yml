@@ -44,6 +44,11 @@ jobs:
           ruby-version: ${{ matrix.ruby }}
       - uses: Swatinem/rust-cache@v2
         with:
+          # rb-sys generates bindings and link flags from the probed Ruby:
+          # each matrix leg needs its own cache, or a leg restores another
+          # Ruby version's rb-sys artifacts and the extension loads with a
+          # mismatched typed-data ABI.
+          key: ruby-${{ matrix.ruby }}
           cache-on-failure: true
       - name: Make the setup-ruby libruby discoverable at runtime
         # rb-sys links test binaries against the probed libruby; on Linux
