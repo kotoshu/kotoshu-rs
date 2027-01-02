@@ -4,7 +4,7 @@
 # 4.1) behind the feature flag. This job builds the reference shim
 # extension (tests/ruby_ext — the exact cdylib shape the kotoshu gem's
 # ext/kotoshu_native will use) and runs the Ruby smoke test against the
-# real engine and the synced fixture dictionaries, under MRI 3.3 and 3.4.
+# real engine and the synced fixture dictionaries, under MRI 3.4 and 4.1.
 
 name: Ruby FFI
 
@@ -35,7 +35,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        ruby: ["3.3", "3.4"]
+        ruby: ["3.4", "4.1"]
     steps:
       - uses: actions/checkout@v4
       - uses: dtolnay/rust-toolchain@stable
@@ -44,6 +44,11 @@ jobs:
           ruby-version: ${{ matrix.ruby }}
       - uses: Swatinem/rust-cache@v2
         with:
+          # rb-sys generates bindings and link flags from the probed Ruby:
+          # each matrix leg needs its own cache, or a leg restores another
+          # Ruby version's rb-sys artifacts and the extension loads with a
+          # mismatched typed-data ABI.
+          key: ruby-${{ matrix.ruby }}
           cache-on-failure: true
       - name: Make the setup-ruby libruby discoverable at runtime
         # rb-sys links test binaries against the probed libruby; on Linux
