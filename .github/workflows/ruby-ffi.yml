@@ -4,7 +4,7 @@
 # 4.1) behind the feature flag. This job builds the reference shim
 # extension (tests/ruby_ext — the exact cdylib shape the kotoshu gem's
 # ext/kotoshu_native will use) and runs the Ruby smoke test against the
-# real engine and the synced fixture dictionaries, under MRI 3.3 and 3.4.
+# real engine and the synced fixture dictionaries, under MRI 3.4 and 4.1.
 
 name: Ruby FFI
 
@@ -35,7 +35,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        ruby: ["3.3", "3.4"]
+        ruby: ["3.4", "4.1"]
     steps:
       - uses: actions/checkout@v4
       - uses: dtolnay/rust-toolchain@stable
